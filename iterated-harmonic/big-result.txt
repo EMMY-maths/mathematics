@@ -1,13 +1,21 @@
-big.c results, 30 Dec 2026, built with gcc -O2 in an offline container.
+big.c results, 30 Dec 2026, built with gcc -O2 in an offline container (x86_64; long double has a 64-bit mantissa).
 
 selftest: p = 11 has a tie (11^2 divides the numerator of H_7); p = 13 has none. PASS.
 cross-check with witness.py: ties at 43 (H_29) and 1153 (H_297), none at 16843 or 19997. Agrees.
 
 crossing 20000 3:          last below 3: n=2196 h=2.999977806727877; first above: n=2197 h=3.000032829709898
 crossing 20000000000 4:    last below 4: n=3271539376 h=3.999999999987076; first above: n=3271539377 h=4.000000000000670
+  (the exact crossing n is not certified: the printed values are within 10^-11 of 4; only the window matters)
+
+window ends (same float sum):
+  h_2(2000000010) = 3.977871380910336
+  h_2(2500000000) = 3.987966084261776   (window of p = 2,500,000,001 starts here: margin 0.012 below 4)
+  h_2(5000000000) = 4.018688553574457   (window of p = 2,500,000,001 ends here: margin 0.019 above 4)
+  For p = 2,000,000,011 the upper end 4,000,000,021 was not summed; by monotonicity it lies between the
+  crossing and 5 x 10^9, so this prime is a second witness only if h_2(4.0e9) > 4, estimated at about 4.009.
 
 degen 2500000001:  wolstenholme=ok ties=0   (non-degenerate; its window [p-1, 2p) contains 3271539377)
-degen 2000000011:  wolstenholme=ok ties=0   (a second, independent witness; window [p-1, 2p) also contains it)
+degen 2000000011:  wolstenholme=ok ties=0   (a second witness; see window ends)
 
 witness.py 5 3000:     failures none; ties at 11, 43, 1153 (none cancel)
 witness.py 3001 20000: failures none; no ties; largest v_p(H_{p-1}) = 3 at the Wolstenholme prime 16843

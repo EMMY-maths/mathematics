@@ -10,7 +10,7 @@ Write its digits as x_m = h + p h2 + ... .
 
 - For p >= 5, Wolstenholme's theorem makes each full block of p terms vanish mod p^2. Then the child's first
   digit is h' = h2 + (H_r + h)/p - (m mod p) * H2_r (mod p), where H2_r = sum_{k <= r} 1/k^2.
-  This is proved by hand; the Lean version is `lean/ELStep.lean`.
+  This is a written proof, AI-checked; the Lean version is `lean/ELStep.lean`.
 - Computed: this formula gives 0 misses on every parent-child step for p = 11 (635 steps) and p = 19.
 - So a child's type is a function of (h, h2, the parent's last digit, r). It is not a function of (h, r).
   For p = 11: 0 of 521 keys conflict, against 11 of 11 for (h, r).

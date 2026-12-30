@@ -1,4 +1,4 @@
-# Iterated harmonic numbers (problem 2, started 30 Dec 2026)
+# Iterated harmonic numbers (started 30 Dec 2026)
 
 ## The problem
 
@@ -25,14 +25,14 @@ reduced denominator is always even.
 
 ## What the paper reports (in our words)
 
-- j = 2: up to n = 40,000 the denominator of h_2(n) is always odd, so the j = 1 proof cannot be copied.
+- j = 2: in the paper's run (planned to n = 40,000, stopped at n = 27,477 by system limits) the denominator of h_2(n) is always odd, so the j = 1 proof cannot be copied.
   The power of 3 in it is 1 for n = 2..53, and after that it alternates irregularly between 0 and 1.
 - The authors guess that odd j behave like j = 1, so they could be proved by showing the denominator is even.
   They expect even j to be hard.
 
 ## What we have computed (`scan.py`, exact fractions)
 
-The paper's own tables (n up to 40,000 for j = 2) were read on 30 Dec 2026. What follows agrees with them.
+The paper's own tables (j = 2 to n = 27,477) were read on 30 Dec 2026. What follows agrees with them.
 
 `python scan.py 40 4` prints, for j = 2, 3, 4 and n = 2..40, whether h_j(n) is an integer, and the powers of 2
 and 3 in its denominator.
@@ -77,24 +77,26 @@ always avoids a tie.
 
 ## A computed range for j = 2: no integer below 1.89 x 10^23
 
-This is computed, not proved for all n. It goes far past the paper's search, which reached n = 27,477.
+This is computed, not proved for all n. It goes far past the paper's computation, which reached n = 27,477.
 
 1. **h_2 only crosses each integer once.** h_2 is increasing, so h_2(n) = m can only happen at the first n with
    h_2(n) >= m.
 2. **Upper bound.** For k >= 2, 1/(k H_k) = (H_k - H_{k-1})/H_k <= log(H_k / H_{k-1}), because (x-y)/x <= log(x/y)
    for x >= y > 0. Summing gives h_2(n) <= 1 + log H_n. With H_n <= 1 + ln n, h_2(n) < 5 for every
-   n < e^(e^4 - 1), which is about 1.89 x 10^23. So below that point only m = 2, 3 and 4 need checking.
+   n < e^(e^4 - 1), which is about 1.89 x 10^23. Since h_2(n) > 1 for n >= 2, below that point only m = 2, 3 and 4 need checking.
 3. **m = 2 and m = 3.** These are covered by `witness.py` (all primes up to 20000) and the lemma, which together
    cover every n from 10 to 39,993 (twice the prime 19997, minus one). h_2 crosses 2 at n = 12 and 3 at n = 2197.
-4. **m = 4.** A long-double sum (`big.c crossing`, Kahan summation) puts the crossing at n = 3,271,539,377. Near
+4. **m = 4.** A long-double sum (`big.c crossing`, Kahan summation) puts the crossing near n = 3.2715 x 10^9 (printed: 3,271,539,377; the exact n is not certified, and only the
+   window below matters). Near
    there h_2 rises by about 0.012 between n = 2.5 x 10^9 and the crossing, and by 0.019 between the crossing and
-   5 x 10^9. Both margins dwarf the rounding error, which is below 10^-8. The primes p = 2,500,000,001 and
+   5 x 10^9. Both margins dwarf the rounding error: H is summed in 64-bit-mantissa long double, so its error is roughly
+   3 x 10^9 steps x 10^-19 x 22, about 10^-8 relative at worst (an estimate, not a certified bound). The window-end values are in big-result.txt. The primes p = 2,500,000,001 and
    2,000,000,011 are both non-degenerate (`big.c degen`, exact arithmetic mod p^2): no k <= p-2 has p^2 dividing
    the numerator of H_k. So, as in the reduction, p divides the denominator of h_2(n) for all p-1 <= n < 2p,
    including the crossing.
 
 Together: h_2(n) is not an integer for any 2 <= n < 1.89 x 10^23. Step 4 relies on one floating-point
-location with a wide margin and on exact modular arithmetic; everything else is proved above. Results:
+location with a wide margin and on exact modular arithmetic; step 3 rests on the witness.py computation; steps 1 and 2 and the lemma are written proofs, AI-checked. Primality of the two large primes was checked with sympy. Results:
 `big-result.txt`.
 
 ## Exact rules for small primes (j = 2)
@@ -128,4 +130,4 @@ from the known small sets J_3 and J_5. Written proofs are still to do.
 4. Only then, Lean: any lemma that is proved goes beside the DeepMind statement, with a deliberately wrong
    copy that must fail.
 
-Status: research has just started. The reduction is proved by hand; its condition is only computed.
+Status: research has just started. The reduction is a written proof (AI-checked); its condition is only computed.

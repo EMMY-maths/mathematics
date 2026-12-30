@@ -14,7 +14,7 @@ as the results: dead ends, refuted ideas and wrong proofs that a checker rejecte
 - `FINDINGS.md`: every result in one table, each labelled proved, computed, known or may be new.
 - `el/NOTES.md`: rough working notes, in our own words. `el/twins/`: the shifted-sum families.
 - `lean/README.md`: what each Lean file proves, its wrong copy, and its result file.
-- `iterated-harmonic/`: just started. The iterated harmonic numbers conjecture (Ash, Ash, Ash and
+- `iterated-harmonic/`: started 30 Dec 2026. The iterated harmonic numbers conjecture (Ash, Ash, Ash and
   Plaza, arXiv 2303.02832), DeepMind's Lean statement of it, sources and a first exact scan.
 
 ## Status

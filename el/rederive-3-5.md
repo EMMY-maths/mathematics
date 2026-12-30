@@ -32,7 +32,7 @@ Number of such p in (P, 2P] << D^4 / P^(3/5+eps) << P^(1 - 5 eps), against about
 ## Verdict
 This derivation agrees with the unpublished AI draft and an unpublished AI referee report at every step. Exponent bookkeeping checked:
 8/5 - 4eps - 3/5 - eps = 1 - 5eps. The limit of the method is 3/5 (need D^4 / P^theta = o(P) with D ~ P^(1-theta)).
-Remaining risk: (a) Steps 1-5 are now machine-checked in non-asymptotic form (lean/work/ThreeFiveFinal.lean, final_count_D4); the eps-statement and dyadic sum are by hand;
+Remaining risk: (a) Steps 1-5 are now machine-checked in non-asymptotic form (lean/ThreeFiveFinal.lean, final_count_D4); the eps-statement and dyadic sum are written proofs, not machine-checked;
 (b) novelty: not found in zbMATH or Google Scholar citing lists of Wu-Chen 2017 and Sanna 2016; MathSciNet unchecked.
 
 ## Ideas to push past 3/5 (untested)

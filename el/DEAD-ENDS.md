@@ -5,7 +5,7 @@ Kept on purpose: what was tried, why it failed, and where the evidence is. Detai
 | Date | Idea | Outcome | Evidence |
 |---|---|---|---|
 | 27-28 Dec | Strassmann / Newton polygon on the whole 1381 tree | Flawed: infinite branch does not converge in Z_p; Strassmann needs a disc, not a tree; slope sign error | NOTES "Two independent AI reviews" |
-| 28 Dec | "1381 is a rare outlier" | Wrong framing: ~1,945 primes tested, one giant is expected; depth is ~1-in-13 under the model | NOTES "Depth test for 1381" |
+| 28 Dec | "1381 is a rare outlier" | Wrong framing: ~1,945 primes tested, one giant is expected; depth is ~1-in-12 under the model | NOTES "Depth test for 1381" |
 | 28 Dec | "Mean 0.999 = critical" as evidence | Circular: finished-tree identity | NOTES "Two independent AI reviews" |
 | 28 Dec | Equal conditional means as proof of mixing | Not mixing | NOTES "Two independent AI reviews" |
 | 28 Dec | Better resultant heights to beat 3/5 | Resultants look full size (ratio rising to ~0.5 at e=14); constant gain only | res_height.py |
