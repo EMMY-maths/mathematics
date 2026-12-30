@@ -1,6 +1,8 @@
 import Mathlib
 -- Modified (Apache-2.0 section 4b): the five Wolstenholme files below are inlined with their
 -- module, import and public-section lines removed. Their proofs are otherwise unchanged.
+-- "LICENSE" in the inlined headers means lean/LICENSE-wolstenholme-Apache-2.0 here; source:
+-- github.com/fahad-96/wolstenholme-zolotarev, commit bec02d3023b5ebb2e6c1aaed75c5c72a2e594a90.
 /-
 Copyright (c) 2026 Fahad. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.

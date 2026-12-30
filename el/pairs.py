@@ -4,7 +4,7 @@
 An infinite branch would be a point t whose prefixes all keep a matching x. This script draws the pairs as an SVG and
 measures whether x depends on t: rank correlation, and whether members on the same branch (same top digit) share
 states more often than chance.
-usage: python -I multi.py P OUT.svg"""
+usage: python -I pairs.py P OUT.svg"""
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script folder; el.py is ours
 from collections import Counter

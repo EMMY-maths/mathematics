@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The family tree that always dies out</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#101412);--ink:light-dark(#15191a,#e8ece9);--mute:light-dark(#5d6663,#9aa5a0);--leaf:light-dark(#2b6f4e,#5fbf8c);--acc:light-dark(#c8371e,#ff7a5c);--band:light-dark(#eef5f0,#17221c);--line:light-dark(#d5ddd8,#2c3832)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -40,6 +38,7 @@ code{font-size:15px}
 </head>
 <body>
 <header class="wrap">
+<p class="small" style="border:1px solid var(--acc);padding:8px 12px;border-radius:6px"><b>Snapshot of 27 December 2026, kept for its pictures.</b> Some labels below were corrected later: the step formula turned out to be known, and the 0.999 average is not evidence. <a href="../../FINDINGS.md">FINDINGS.md</a> is the current, authoritative record.</p>
 <h1>The family tree that always dies out (as far as anyone can tell)</h1>
 <p class="lede">An open maths puzzle from 1991, explained without equations: what Claude rechecked, what turned out to be known already, and the one or two pieces that may be new.</p>
 </header>
@@ -92,7 +91,6 @@ code{font-size:15px}
 <div><b>No memory</b>A child's number of children doesn't depend on its parent's. For the prime 127 the average is 1.00 whatever the parent had. The coin-flip model passes this test.</div>
 <div><b>Two worlds, unlinked</b>Where a member sits in the tree and its hidden "state" behave independently (correlation −0.002 for 127). That fits the model, and it rules out an easy shortcut.</div>
 <div><b>No short cut through recent digits</b>A member's state is not fixed by its last few digits. The whole ancestry matters. That is why the problem resembles Collatz <i>run backwards</i>.</div>
-<div><b>On a knife edge</b>For 127, members average 0.999 children each, as close to exactly one as it gets. That is why its tree lives so long before dying.</div>
 </div>
 </section>
 
@@ -130,9 +128,9 @@ const rows=[
  ['Three wrong counts in Boyd\'s 1994 table (primes 19, 47, 59)','known','Real but already spotted: Max Alekseyev flagged them in the OEIS in 2012. Our values 25, 24, 23 match his.'],
  ['The child-count rule: how many children a member gets depends on one hidden number','known','Rediscovered: it is Theorem 3.1 of the 1991 paper.'],
  ['The pairing: children come in mirror pairs (+1 with +5, +0 with +6 for the prime 7)','known','Rediscovered: it is equation (5.8) of the 1991 paper. In the tree above, only the middle digit +3 has no partner.'],
- ['The step formula: the exact rule that predicts each child\'s hidden number from its parent','ours','Not in any source checked. Tested on every parent and child for every prime tried (3,514 steps for 127), no misses. Its core is now machine-checked in Lean for every prime (taking Wolstenholme’s 1862 theorem as given).'],
+ ['The step formula: the exact rule that predicts each child\'s hidden number from its parent','known','Corrected after this snapshot: it is the mod p^2 form of Theorem 3.1 of the 1991 paper, used by Boyd 1994. Our contribution is a Lean check. Earlier text: not in any source checked. Tested on every parent and child for every prime tried (3,514 steps for 127), no misses. Its core is now machine-checked in Lean for every prime (taking Wolstenholme’s 1862 theorem as given).'],
  ['Reading the tree as a Collatz-type map ("add, then divide by the prime")','ours','No source links the two problems.'],
- ['No memory between generations; the two "worlds" are independent','ours','New measurements, not proofs. They support the coin-flip model.'],
+ ['Position and hidden state look unrelated across generations','ours','Weak evidence only (a correlation near zero); it does not show independence.'],
  ['Shortcut through recent digits','neg','Tested and failed. Useful anyway: it showed the right Collatz twin is the backwards tree.']
 ];
 const lab={known:'Known before',ours:'May be new',neg:'Dead end (useful)'};

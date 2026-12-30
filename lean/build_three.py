@@ -1,8 +1,9 @@
 # Builds ELThree.lean: Wolstenholme (fahad-96, Apache-2.0, inlined) + ELSmall core + three_body.lean.
 import sys
 from gen_small import HEAD
-W = "ext/wolstenholme/Wolstenholme/"  # fahad-96 Wolstenholme sources, fetched beside this script
-out = ["import Mathlib\n", "-- Modified (Apache-2.0 section 4b): the five Wolstenholme files below are inlined with their\n-- module, import and public-section lines removed. Their proofs are otherwise unchanged.\n"]
+# Sources: git clone https://github.com/fahad-96/wolstenholme-zolotarev ext/wolstenholme (commit bec02d3023b5ebb2e6c1aaed75c5c72a2e594a90).
+W = "ext/wolstenholme/Wolstenholme/"
+out = ["import Mathlib\n", "-- Modified (Apache-2.0 section 4b): the five Wolstenholme files below are inlined with their\n-- module, import and public-section lines removed. Their proofs are otherwise unchanged.\n-- \"LICENSE\" in the inlined headers means lean/LICENSE-wolstenholme-Apache-2.0 here; source:\n-- github.com/fahad-96/wolstenholme-zolotarev, commit bec02d3023b5ebb2e6c1aaed75c5c72a2e594a90.\n"]
 for f in ["Basic", "PowerSums", "Harmonic", "Binomial", "Main"]:
     for line in open(W + f + ".lean", encoding="utf-8"):
         if line.startswith(("module", "public import", "import", "public section")):

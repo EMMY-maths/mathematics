@@ -11,8 +11,7 @@ window ends (same float sum):
   h_2(2000000010) = 3.977871380910336
   h_2(2500000000) = 3.987966084261776   (window of p = 2,500,000,001 starts here: margin 0.012 below 4)
   h_2(5000000000) = 4.018688553574457   (window of p = 2,500,000,001 ends here: margin 0.019 above 4)
-  For p = 2,000,000,011 the upper end 4,000,000,021 was not summed; by monotonicity it lies between the
-  crossing and 5 x 10^9, so this prime is a second witness only if h_2(4.0e9) > 4, estimated at about 4.009.
+  Rigorous bounds for all four window ends: see certify.py (python certify.py 100000).
 
 degen 2500000001:  wolstenholme=ok ties=0   (non-degenerate; its window [p-1, 2p) contains 3271539377)
 degen 2000000011:  wolstenholme=ok ties=0   (a second witness; see window ends)

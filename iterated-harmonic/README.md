@@ -17,7 +17,10 @@ reduced denominator is always even.
   The College Mathematics Journal (2026), doi:10.1080/07468342.2026.2621673.
 - Lean statement: google-deepmind/formal-conjectures, `FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean`,
   tagged `research open`. A copy, unchanged, is in `formal/` with that project's Apache-2.0 licence.
-  It was taken at commit 384a0d0 (30 Dec 2026).
+  It was taken at commit 384a0d0e79b08027ae992a3feda8fa75c794806a (30 Dec 2026):
+  https://github.com/google-deepmind/formal-conjectures/blob/384a0d0e79b08027ae992a3feda8fa75c794806a/FormalConjectures/Arxiv/2303.02832/IteratedHarmonic.lean
+  Nothing in this folder proves or partly formalises its theorem `iteratedHarmonic_intCast_iff`. The copy is for
+  reference only, and it builds only inside formal-conjectures (it needs `module` and `FormalConjecturesUtil`).
 - MathWorld, "Iterated Harmonic Number": https://mathworld.wolfram.com/IteratedHarmonicNumber.html
 - MathDB entry 357631 lists the problem, with no progress recorded (checked 30 Dec 2026).
 - Related but different: the constants C_H(r) left by iterated harmonic sums (a "telescoping representation"
@@ -41,7 +44,7 @@ and 3 in its denominator.
 - j = 2: the denominator is always odd, and divisible by exactly 3^1. This agrees with the paper.
 - j = 3: the power of 2 is 2 for n = 2..11, 0 at n = 12, 3 for n = 13..31 and 6 for n = 32..40.
   So a proof using only the prime 2 fails for j = 3 as well. The paper already reports this (n <= 2000).
-- j = 4: the power of 2 is 0 for n = 2..11, then 3. The power of 3 grows from 0 to 2.
+- j = 4: the power of 2 is 0 for n = 2..11, then 3. The power of 3 varies between 0 and 2 (it is not monotone).
 
 ## A reduction for j = 2 (30 Dec 2026)
 
@@ -63,7 +66,7 @@ postulate gives a prime p with n/2 < p <= n. Then p >= 5 and n < 2p, so by the l
 of h_2(n), and h_2(n) is not an integer. The cases 2 <= n < 10 are checked directly (`scan.py`). So the
 conjecture for j = 2 would follow.
 
-This is Kürschák's Bertrand argument for H_n, moved to the next level. The paper uses Bertrand only for j = 1,
+This is the classical Bertrand argument that H_n is never an integer, moved to the next level. The paper uses Bertrand only for j = 1,
 and it does not discuss h_2(p-1).
 
 **Why the condition is plausible.** For k < p, v_p(D_2(k)) = -v_p(H_k). By Wolstenholme's theorem,
@@ -77,7 +80,7 @@ always avoids a tie.
 
 ## A computed range for j = 2: no integer below 1.89 x 10^23
 
-This is computed, not proved for all n. It goes far past the paper's computation, which reached n = 27,477.
+This is computed, not proved for all n. It extends the paper's computation, which reached n = 27,477.
 
 1. **h_2 only crosses each integer once.** h_2 is increasing, so h_2(n) = m can only happen at the first n with
    h_2(n) >= m.
@@ -86,18 +89,19 @@ This is computed, not proved for all n. It goes far past the paper's computation
    n < e^(e^4 - 1), which is about 1.89 x 10^23. Since h_2(n) > 1 for n >= 2, below that point only m = 2, 3 and 4 need checking.
 3. **m = 2 and m = 3.** These are covered by `witness.py` (all primes up to 20000) and the lemma, which together
    cover every n from 10 to 39,993 (twice the prime 19997, minus one). h_2 crosses 2 at n = 12 and 3 at n = 2197.
-4. **m = 4.** A long-double sum (`big.c crossing`, Kahan summation) puts the crossing near n = 3.2715 x 10^9 (printed: 3,271,539,377; the exact n is not certified, and only the
-   window below matters). Near
-   there h_2 rises by about 0.012 between n = 2.5 x 10^9 and the crossing, and by 0.019 between the crossing and
-   5 x 10^9. Both margins dwarf the rounding error: H is summed in 64-bit-mantissa long double, so its error is roughly
-   3 x 10^9 steps x 10^-19 x 22, about 10^-8 relative at worst (an estimate, not a certified bound). The window-end values are in big-result.txt. The primes p = 2,500,000,001 and
+4. **m = 4.** `certify.py` (output in `certify-result.txt`) gives rigorous bounds (interval arithmetic for k <= 10^5, then
+   ln k + gamma < H_k < ln k + gamma + 1/(2k) and integral comparison for the tail):
+   h_2(2,500,000,000) <= 3.98797 and h_2(5,000,000,001) >= 4.01868, so h_2 crosses 4 inside the window
+   [p-1, 2p) of p = 2,500,000,001; likewise h_2(2,000,000,010) <= 3.97788 and h_2(4,000,000,021) >= 4.00890 for
+   p = 2,000,000,011. A long-double sum (`big.c crossing`) agrees and puts the crossing near n = 3.2715 x 10^9;
+   the exact n is not needed. The primes p = 2,500,000,001 and
    2,000,000,011 are both non-degenerate (`big.c degen`, exact arithmetic mod p^2): no k <= p-2 has p^2 dividing
    the numerator of H_k. So, as in the reduction, p divides the denominator of h_2(n) for all p-1 <= n < 2p,
    including the crossing.
 
-Together: h_2(n) is not an integer for any 2 <= n < 1.89 x 10^23. Step 4 relies on one floating-point
-location with a wide margin and on exact modular arithmetic; step 3 rests on the witness.py computation; steps 1 and 2 and the lemma are written proofs, AI-checked. Primality of the two large primes was checked with sympy. Results:
-`big-result.txt`.
+Together: h_2(n) is not an integer for any 2 <= n < 1.89 x 10^23. Steps 3 and 4 rest on computations
+(`witness.py`, `big.c degen` mod p^2, and the interval bounds of `certify.py`); steps 1 and 2 and the lemma are
+written proofs, AI-checked. Primality of the two large primes was checked with sympy. Results: `big-result.txt`.
 
 ## Exact rules for small primes (j = 2)
 
@@ -110,7 +114,7 @@ Let N_b(n) count the a >= 0 with b * p^a <= n.
   n = 4..2499, 0 or -1 for n = 2500..12499, and -2 again from 12500.
 
 All three were computed for n <= 20000 by `padic.py`. A stronger rule mod 25 was proposed and fails first at
-n = 2500; see DEAD-ENDS below. The 3- and 5-adic rules come from the scaling p^a H_{p^a m} = H_m (mod p^2) and
+n = 2500; see [Dead ends](#dead-ends) below. The 3- and 5-adic rules come from the scaling p^a H_{p^a m} = H_m (mod p^2) and
 from the known small sets J_3 and J_5. Written proofs are still to do.
 
 ## Dead ends
@@ -130,4 +134,4 @@ from the known small sets J_3 and J_5. Written proofs are still to do.
 4. Only then, Lean: any lemma that is proved goes beside the DeepMind statement, with a deliberately wrong
    copy that must fail.
 
-Status: research has just started. The reduction is a written proof (AI-checked); its condition is only computed.
+Status: early research. The reduction is a written proof (AI-checked); its condition is only computed.

@@ -1,0 +1,130 @@
+formal-conjectures 017f9f77ee753c7a00de0171c9f73a19832b4e89; leanprover/lean4:v4.36.0
+
+== lean/ELSmall.lean
+'ELSmall.parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELSmall.J3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELSmall.J5' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== lean/ELSmallBad.lean
+lean/ELSmallBad.lean:175:8: error: unsolved goals
+'ELSmall.parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELSmall.J3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit 1
+
+== lean/ELStep.lean
+'EL.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== lean/ELStepBad.lean
+lean/ELStepBad.lean:93:66: error: unsolved goals
+'EL.step' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit 1
+
+== lean/ELThree.lean
+'ELSmall.el_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== lean/ELThreeBad.lean
+lean/ELThreeBad.lean:805:97: error: Application type mismatch: The argument
+lean/ELThreeBad.lean:807:29: error: Application type mismatch: The argument
+lean/ELThreeBad.lean:811:29: error: Application type mismatch: The argument
+'ELSmall.el_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit 1
+
+== lean/ThreeFive.lean
+'ThreeFive.diam_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.wide_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma5_comb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma1_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.common_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma5' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== lean/ThreeFiveBad.lean
+lean/ThreeFiveBad.lean:10:2: error: `simp` made no progress
+lean/ThreeFiveBad.lean:14:2: error: Tactic `decide` proved that the proposition
+exit 1
+
+== lean/ThreeFiveComb.lean
+exit 0
+
+== lean/ThreeFiveFinal.lean
+'ThreeFive.det_dvd_of_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma2_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.res_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.sum_factorization_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemmaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.witness_le_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma5_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.coeff_fZ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.res_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.sum_log_res_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.markov' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.big_fibre_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.final_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.final_div' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.final_count_D4' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== lean/ThreeFiveFinalBad.lean
+lean/ThreeFiveFinalBad.lean:796:65: error: unsolved goals
+lean/ThreeFiveFinalBad.lean:829:2: error: mod_cast has type
+lean/ThreeFiveFinalBad.lean:968:2: error: linarith failed to find a contradiction
+'ThreeFive.det_dvd_of_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma2_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.res_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.sum_factorization_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemmaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.witness_le_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma5_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.coeff_fZ_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.res_abs_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ThreeFive.lemma3' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ThreeFive.sum_log_res_le' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ThreeFive.markov' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ThreeFive.big_fibre_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.final_count' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ThreeFive.final_div' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'ThreeFive.final_count_D4' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit 1
+
+== lean/ThreeFivePoly.lean
+exit 0
+
+== lean/ThreeFiveRes.lean
+'ThreeFive.det_dvd_of_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma2_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.res_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.sum_factorization_log_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemmaC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.witness_le_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma5_T' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== lean/ThreeFiveRes1.lean
+'ThreeFive.det_dvd_of_cols' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.det_dvd_of_ker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ThreeFive.lemma2_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== lean/ThreeFiveResBad.lean
+lean/ThreeFiveResBad.lean:714:2: error: omega could not prove the goal:
+lean/ThreeFiveResBad.lean:718:33: error: unsolved goals
+lean/ThreeFiveResBad.lean:723:2: error: Type mismatch: After simplification, term
+exit 1
+
+== el/lean/ELTwinDescent.lean
+'ELTwin.twin_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+
+== el/lean/ELTwinDescentBad.lean
+el/lean/ELTwinDescentBad.lean:69:23: error: Application type mismatch: The argument
+'ELTwin.twin_descent' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit 1

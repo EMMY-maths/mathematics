@@ -28,16 +28,22 @@ series has finitely many zeros in a disc. The hope was to bound the whole tree t
 
 ## Depth test for 1381 (28 Dec 2026; levels.py, depth-run.txt)
 
-- Computed, from the real generation sizes of 215 trees (primes 3 to 1380, not 397): mean children per member
+- Correction (30 Dec 2026, from an independent review): the 215 trees below leave out four primes whose runs were
+  long or stopped by a limit: 83 (finished, depth 338, `out/levels-83.txt`), 397 (depth at least 385), 1093 (at
+  least 142) and 1277 (at least 76, `depth-run2.txt`). So the list of deepest trees and the count of trees reaching
+  depth 100 below are wrong as stated: 83 and 397 are deeper than 661, and at least three more trees pass depth 100.
+  The comparison with the model has not yet been redone with these trees included (as censored data).
+- Computed, from the real generation sizes of 215 trees (primes 3 to 1380, without 83, 397, 1093, 1277): mean children per member
   about 1.007, offspring variance about 2.7 to 3.1. The variance is not 1, because children come in mirror pairs.
 - Deepest trees: 661 (depth 173), 127 (145), 1231 (141). Four of 215 reach depth 100; the critical model predicts 3.2.
 - Under that model, depth 3800 or more (1381's depth, from Carofiglio-Cherubini-Gambini 2025) is about a 1-in-12
-  event among primes up to 1381. The AI reviews corrected this: about 1,945 primes have been tested, so one such
+  event among primes up to 1381. The AI reviews corrected this: all 1,944 primes up to 16,843 have been tested (Carofiglio-Cherubini-Gambini 2025), so one such
   giant is expected.
 - Traits tested against depth, with the rule fixed before computing (2000 shuffles, Bonferroni over 6 traits):
   Bernoulli irregularity, Euler irregularity, maximum fibre, p mod 4, p mod 8 and first-generation size.
   Only first-generation size passes, and the model predicts that one. Nothing marks 1381 out.
-- 397: stopped at a 10-million-check limit with 25,454 members found, so |J_397| >= 25,454.
+- 397: an early run stopped at a 10-million-check limit with 25,454 members; a longer run (`out/levels-397.txt`)
+  reached depth 385 with 74,784 members, so |J_397| >= 74,784. The published exact value is 701,533 (Carofiglio-Cherubini-Gambini 2025; see LIT-UNCLEAR.md).
 
 ## Two independent AI reviews (28 Dec 2026)
 

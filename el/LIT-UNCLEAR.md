@@ -1,6 +1,6 @@
-# Literature: the two "unclear" items (28 Dec 2026, about 10:30 am)
+# Literature: the two "unclear" items (28 Dec 2026)
 
-Searched with web search (extended) and Perplexity. The searches
+Searched with web search tools. The searches
 were fewer than planned. Repositories were seen only as search results, not opened.
 
 ## A. Lean proof of the step congruence H*(pm + r) = H(r) - p m H2(r) mod p^2
@@ -37,7 +37,7 @@ Verdict: OPEN AND APPARENTLY UNSTUDIED AS A PER-PRIME FINITENESS QUESTION; the d
   would be a proof for one prime (as Eswarathasan-Levine did for p = 3, 5, 7), or a tree-step law for A_n.
 
 ## Also asked: Erdos #291 forum thread (Sanna's comment)
-Not reached this time (no new route tried beyond search). Still to check by hand.
+Not reached this time (no new route tried beyond search). Still to check.
 
 ## Overall status of our candidate items
 - M_p table to 3 million and the per-prime bound #J_p(x) <= 2 M_p x^(log M_p / log p): not found (LIT-FIBRES.md).
@@ -46,7 +46,7 @@ Not reached this time (no new route tried beyond search). Still to check by hand
 - Lean step: known maths, minor formalization.
 - Alternating analogue: question apparently unstated in print; our data is small.
 
-## Update 28 Dec 2026, ~4 pm: CCG 2025 paper read in full, Erdős #291 page read
+## Update 28 Dec 2026: CCG 2025 paper read in full, Erdős #291 page read
 Carofiglio, Cherubini, Gambini, Bull. Aust. Math. Soc. 113 (2026) 15-25 (open access, CC BY):
 - J_p finite for all p <= 16843 except possibly 1381; |J_83| = 43038, |J_127| = 3515, |J_397| = 701533 exact,
   |J_1381| >= 7521563 (stopped at level 3800). Extinction levels: M_397 = 1815, M_1381 >= 3801.
@@ -59,4 +59,4 @@ J_p ∩ [1, p-1]; Woett (and Wu-Chen JNT 175, 2017, Lemma 2.4) bound that first-
 Effect on our claims:
 - Our per-prime size bound #J_p(x) <= 2 M_p x^(log M_p / log p) is the Wu-Chen method with our measured crowding in
   place of their general ~p^(2/3) bound. The idea is NOT new; only the numbers (and so the per-prime exponents) are.
-- The crowding table to 3 million (max 22) remains, as far as checked, new data.
+- The table of M_p for primes below 3 million (maximum 22; `bigtable-3e6.txt`) was not found in the sources checked.

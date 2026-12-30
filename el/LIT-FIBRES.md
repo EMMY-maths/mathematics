@@ -1,6 +1,6 @@
 # Literature: fibres of H_r mod p (r = 0..p-1)
 
-Searched 27 Dec 2026 (web search, Perplexity search/context). Fetch failures: erdosproblems.com forum thread 291 (blocked for Perplexity, socket hang-up on WebFetch; not retried). Springer full texts are paywalled; only abstracts and reviews were read.
+Searched 27 Dec 2026 with web search tools. Not read: the erdosproblems.com forum thread for problem 291 (it could not be fetched then; it was read on 28 Dec, see LIT-UNCLEAR.md). Springer full texts are paywalled; only abstracts and reviews were read.
 
 ## 1. Upper bounds on M_p = max_c #{r < p : H_r = c}
 

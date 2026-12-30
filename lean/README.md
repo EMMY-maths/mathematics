@@ -1,18 +1,44 @@
 # Lean proofs
 
-Each proof sits beside a deliberately wrong copy (`*Bad.lean`). The wrong copy must fail to check. That shows
-the checker is really reading the statement, not passing it unseen. Results are in the `*-result.txt` files.
-A file passes when Lean exits 0 and `#print axioms` lists only propext, Classical.choice and Quot.sound,
-which means no `sorry`.
+Lean is a proof checker: it accepts a proof only if every step follows from the rules. A Lean proof checks only
+the statement written in the file, so read the statement before trusting the claim.
 
-| File | What it proves | Wrong copy | Result |
-|---|---|---|---|
-| ELSmall.lean | J_3 = {2, 7, 22} and J_5 = {4, 20, 24}, complete | ELSmallBad.lean (drops 22) | elsmall-result.txt |
-| ELStep.lean | Step congruence H*(pm+r) = H(r) - p m H2(r) mod p^2, assuming Wolstenholme | ELStepBad.lean (one sign flipped) | elstep-result.txt |
-| ELThree.lean | {p-1, p^2-p, p^2-1} lies in J_p for p >= 5 (Eswarathasan-Levine 1991) | ELThreeBad.lean (p >= 3, false at 3) | elthree-result.txt |
-| ThreeFive*.lean | Counting core of the 3/5 fibre bound, up to `final_count_D4` | ThreeFiveBad, ThreeFiveResBad, ThreeFiveFinalBad | threefive-result.txt |
-| ../el/lean/ELTwinDescent.lean | Twin families: no roots means an empty family | ELTwinDescentBad.lean | ../el/lean/eltwin-result.txt |
+Most proofs sit beside a `*Bad.lean` copy, altered so that the same proof must fail (a false statement, a flipped
+sign, or a dropped case). The Bad copy failing shows that the checker really reads the statement.
 
-ELThree.lean and ELThreeBad.lean inline the Wolstenholme proofs from github.com/fahad-96 under the Apache-2.0
-licence (`LICENSE-wolstenholme-Apache-2.0`). `build_three.py` builds them from those sources, `gen_small.py` and
-`three_body.lean`. Checked with Lean 4 and Mathlib as pinned by google-deepmind/formal-conjectures.
+All results come from one run, recorded in [check-result.txt](check-result.txt) by [check-all.sh](check-all.sh).
+A good file passes when Lean exits 0 and `#print axioms` lists only propext, Classical.choice and Quot.sound,
+which means no `sorry`. A Bad file passes its test when Lean exits non-zero.
+
+| File | What it proves | Bad copy (what changed) |
+|---|---|---|
+| [ELSmall.lean](ELSmall.lean) | J_3 = {2, 7, 22} and J_5 = {4, 20, 24}, complete | ELSmallBad.lean (drops 22) |
+| [ELStep.lean](ELStep.lean) | Step congruence H*(pm+r) = H(r) - p m H2(r) mod p^2, with Wolstenholme's congruences as hypotheses | ELStepBad.lean (one sign flipped) |
+| [ELThree.lean](ELThree.lean) | {p-1, p^2-p, p^2-1} lies in J_p for p >= 5 (Eswarathasan-Levine 1991) | ELThreeBad.lean (p >= 3, false at 3) |
+| [ThreeFiveFinal.lean](ThreeFiveFinal.lean) | Counting core of the 3/5 fibre bound, ending in `final_count_D4`. Self-contained | ThreeFiveFinalBad.lean (a height bound at line 796 made much stronger, and the final constant 120 changed to 1; not shown false, but the proof must fail) |
+| [../el/lean/ELTwinDescent.lean](../el/lean/ELTwinDescent.lean) | Twin families, abstract descent lemma: no roots means an empty family | ../el/lean/ELTwinDescentBad.lean (hypothesis par n < n weakened to par n <= n) |
+
+Earlier stages of the 3/5 work, kept to show the route; `ThreeFiveFinal.lean` contains everything they prove:
+ThreeFive.lean (with ThreeFiveBad.lean, two short false statements), ThreeFiveComb.lean and ThreeFivePoly.lean (helper
+stages with no axiom lines), ThreeFiveRes.lean and ThreeFiveRes1.lean (with ThreeFiveResBad.lean).
+`three_body.lean` is not a standalone file; `build_three.py` uses it.
+
+FormalConjectures already marks `eswarathasan_levine_three_elements_subset` (the ELThree statement) as solved and
+links an earlier formal proof. Ours was written independently. The set `S p` in `three_body.lean` is FC's
+`harmonicNumDivisibleSet`.
+
+## Licence of the inlined code
+
+ELThree.lean and ELThreeBad.lean inline the Wolstenholme proofs from
+github.com/fahad-96/wolstenholme-zolotarev (commit bec02d3023b5ebb2e6c1aaed75c5c72a2e594a90) under the Apache-2.0
+licence ([LICENSE-wolstenholme-Apache-2.0](LICENSE-wolstenholme-Apache-2.0)). `build_three.py` builds them from those
+sources, `gen_small.py` and `three_body.lean`, and adds a change note at the top.
+
+## Check them yourself
+
+1. Clone https://github.com/google-deepmind/formal-conjectures and check out commit
+   017f9f77ee753c7a00de0171c9f73a19832b4e89. Its `lean-toolchain` is leanprover/lean4:v4.36.0, and it pins Mathlib.
+2. In that folder run `lake exe cache get`.
+3. Still in that folder run `sh /path/to/this/repo/lean/check-all.sh /path/to/this/repo`.
+
+One file takes from seconds to a few minutes.

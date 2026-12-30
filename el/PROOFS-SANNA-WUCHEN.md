@@ -4,7 +4,7 @@ Written 27 Dec 2026. J_p = {n : v_p(H_n) > 0}, J_p(x) = #(J_p ∩ [1,x]).
 
 ## Access
 - Sanna: read in full (author manuscript, AperTO Turin: iris.unito.it/retrieve/e27ce42a-c9b2-2581-e053-d805fe0acbaa/padicharm.pdf). Not on arXiv.
-- Wu-Chen, JNT 175 (2017) 66-86: **not read**. No arXiv version exists. The open-archive copy on ScienceDirect refused automated fetches (bot wall), and a Perplexity fetch was refused by the safety check. Its proof is **reconstructed** from two secondary sources:
+- Wu-Chen, JNT 175 (2017) 66-86: **not read**. No arXiv version exists, and no open copy was obtained. Its proof is **reconstructed** from two secondary sources:
   - Altuntaş, Bull. Korean Math. Soc. 60 (2023) 933-955 (koreascience.kr, read in full). It re-runs Wu-Chen for H^(s) and says "for s=1 ... the result follows from [Wu-Chen]" and cites "[22, Lemma 2.3]".
   - Wu-Chen, arXiv:1711.00184 (uses their bound as (1.1)).
   Wu-Chen's own remarks (item 4) are therefore unknown. They also prove density results for T_p, which are not covered here.
