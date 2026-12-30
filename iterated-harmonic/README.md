@@ -46,6 +46,15 @@ and 3 in its denominator.
   So a proof using only the prime 2 fails for j = 3 as well. The paper already reports this (n <= 2000).
 - j = 4: the power of 2 is 0 for n = 2..11, then 3. The power of 3 varies between 0 and 2 (it is not monotone).
 
+## Earlier work found afterwards (30 Dec 2026)
+
+Two public, unrefereed repositories got here first. We found them only after the work below was done:
+- [IKKNIGHT/S1-Proofs](https://github.com/IKKNIGHT/S1-Proofs) (pull request 6, merged 8 Dec 2026): the reduction below, with a Lean proof (`Problems/IteratedHarmonic/PadicReduction.lean`), and the
+  condition checked numerically for p < 10^6.
+- [sashwathsk2588/conjecture-proofs](https://github.com/sashwathsk2588/conjecture-proofs) (from 21 Dec 2026): Lean proofs of the 3-adic rule and a general p-adic law (which gives our 5-adic rule), and of
+  non-integrality for 2 <= n < 4 x 5^2154, far beyond our range below.
+We have not checked their Lean code. What follows is our independent route to the same kind of results.
+
 ## A reduction for j = 2 (30 Dec 2026)
 
 *Credit:* two AI models (OpenAI GPT-6.3 Astra and Claude Opus 5.5) were asked, from public information only,
@@ -123,6 +132,9 @@ from the known small sets J_3 and J_5. Written proofs are still to do.
   but the true value is 0. A claimed lower log-density of 74/75 for non-integral n rested on it, so that claim
   falls. Using only the 3-adic rule and the weak 5-adic rule gives at most 14/15, and that derivation is unchecked.
 - A purely 2-adic proof fails for j = 2 (always odd) and for j = 3 (h_3(12)).
+- An AI model (GPT-6.3 Astra, 30 Dec 2026) claimed that the base-2 Wieferich primes 1093 and 3511 give ties,
+  with p^2 dividing H_{(p-1)/2}. False: exact computation gives v_p(H_{(p-1)/2}) = 1 at both, and no k < p-1 has
+  p^2 | H_k. Its algebra slipped: q_p(2) = pQ makes -2 q_p(2) divisible by p only once.
 
 ## Plan
 

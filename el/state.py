@@ -9,9 +9,16 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the s
 from collections import Counter
 from el import Tree, J
 
-def one(p):
+def one(p, kmax=60):
+    try:
+        return one_k(p, kmax)
+    except AssertionError as e:
+        if "raise PREC" not in str(e): raise
+        return one(p, 2 * kmax)  # deep trees (127 has depth 145) need more p-adic digits
+
+def one_k(p, kmax):
     j = J(p)[0]
-    t = Tree(p, 60 if len(j) < 5000 else 480)
+    t = Tree(p, kmax)
     Hr = [0] + [t.H(r, 1) for r in range(1, p)]
     mult = Counter(Hr)
     js = set(j)

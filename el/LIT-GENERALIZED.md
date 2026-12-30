@@ -32,7 +32,7 @@ Web only. "Read" = full text checked.
   - Method, part 1, the p-adic tree: if pn+r is in J_p, then n is in J_p.
   - Method, part 2, a short-interval lemma: #(J_p ∩ [x, x+y]) < 3y^{2/3}/2 + 1 for y < p. It is proved by counting roots mod p of polynomials.
 - **Wu, B.-L. & Chen, Y.-G., J. Number Theory 175 (2017) 66-86, doi:10.1016/j.jnt.2016.11.027.** #J_p(x) <= 3 x^{2/3 + 1/(25 log p)}. This is the best found. Method not read.
-- **Carofiglio, Cherubini & Gambini, Bull. Aust. Math. Soc. 2025, arXiv:2503.15714** (read).
+- **Carofiglio, Cherubini & Gambini, Bull. Aust. Math. Soc. 113 (2026) 15-25, arXiv:2503.15714 (2025)** (read).
   - J_p is finite for all p <= 16843 except possibly p = 1381. Elements still appear up to 13813800.
   - There is no v_p(H_n) >= 4 for those p.
 - Boyd 1994 covered p <= 547 except 83, 127, 397. There is no general finiteness proof.

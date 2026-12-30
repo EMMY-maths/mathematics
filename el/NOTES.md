@@ -30,9 +30,17 @@ series has finitely many zeros in a disc. The hope was to bound the whole tree t
 
 - Correction (30 Dec 2026, from an independent review): the 215 trees below leave out four primes whose runs were
   long or stopped by a limit: 83 (finished, depth 338, `out/levels-83.txt`), 397 (depth at least 385), 1093 (at
-  least 142) and 1277 (at least 76, `depth-run2.txt`). So the list of deepest trees and the count of trees reaching
-  depth 100 below are wrong as stated: 83 and 397 are deeper than 661, and at least three more trees pass depth 100.
-  The comparison with the model has not yet been redone with these trees included (as censored data).
+  least 142) and 1277 (at least 114, `depth-run2.txt`). The bullets below the redo are kept as first written.
+- Redo with all 219 trees (30 Dec 2026; `depth_redo.py`, run from el/), unfinished runs as lower bounds:
+  pooled children per member 0.9987, variance per member 2.02 (3,372 generation steps). The earlier "variance 2.7
+  to 3.1" does not reproduce; 2.02 is what mirror pairs predict. Deepest: 397 (dies at level 1815, published),
+  83 (338), 661 (173), 127 (145), 1093 (>= 142), 1231 (141), 1277 (>= 114), 1259 (107).
+  Trees reaching depth 100: at least 8; the critical model (Kolmogorov, 2/(sigma^2 n) per first-generation member,
+  sigma^2 = 2.02) expects 4.0, Poisson P(>= 8) = 0.05. Depth 140: 6 against 2.9 (P = 0.07). Depth 300: 2 against
+  1.3 (P = 0.39). The formula was checked by simulation (0.0111 against 0.0100). The thresholds were chosen after
+  looking, so this is a mild excess of long trees, not a significant one. Heuristic.
+  With sigma^2 = 2.02, depth 3800 among the primes up to 1381 is about a 1-in-10 event, and about one such tree is
+  expected among the 1,944 primes up to 16,843. So 1381 is still not an outlier.
 - Computed, from the real generation sizes of 215 trees (primes 3 to 1380, without 83, 397, 1093, 1277): mean children per member
   about 1.007, offspring variance about 2.7 to 3.1. The variance is not 1, because children come in mirror pairs.
 - Deepest trees: 661 (depth 173), 127 (145), 1231 (141). Four of 215 reach depth 100; the critical model predicts 3.2.

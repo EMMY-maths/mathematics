@@ -46,7 +46,7 @@ So 1/(25 log p) = log_p e^{1/25}, the per-level cost of the constant (9/8)^{1/3}
 **Item 4.** Unknown: the paper was not readable. Structural point: the 2/3 is optimal for the gap-counting method. Any fibre of r ↦ H_r mod p is bounded only through "#gaps of size d ≤ d-1". Beating 2/3 needs real input on the value distribution of H_r mod p, or on which fibre is selected (H_n/p mod p).
 
 ## Item 5: later work (OpenAlex cites lists, 27 Dec 2026: 19 citers of Wu-Chen, 28 of Sanna)
-- **No improvement of the s=1 bound found.** Carofiglio-Cherubini-Gambini, Bull. Austral. Math. Soc. 2025 (arXiv:2503.15714), still quote Wu-Chen as the best bound.
+- **No improvement of the s=1 bound found.** Carofiglio-Cherubini-Gambini, Bull. Aust. Math. Soc. 113 (2026) (arXiv:2503.15714, 2025), still quote Wu-Chen as the best bound.
 - Altuntaş 2023 extends the bound to H^(s): 3x^{2/3+1/(25 log p)+log s/(3 log p)+log s/(3 log x)}.
 - Wu-Chen, CRAS 2018 (arXiv:1711.00184), apply it: I_{p^k}(x) ≤ 4(p^k)^{1/3-1/(25 log p)}x^{2/3+1/(25 log p)}.
 - Not checked: "On the finiteness of some p-divisible sets" (2024, difference sets of H^(s)), and arXiv 2610.26622 (signed harmonic sums).
