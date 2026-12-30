@@ -1,0 +1,13 @@
+ELThree check, 30 Dec 2026: offline container (no network, read-only mount), Lean environment of
+google-deepmind/formal-conjectures at commit 017f9f77ee753c7a00de0171c9f73a19832b4e89.
+ELThree.lean must exit 0 with standard axioms only; ELThreeBad.lean (p >= 3) must fail.
+== ELThree
+'ELSmall.el_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+== ELThreeBad
+/w/ELThreeBad.lean:805:97: error: Application type mismatch: The argument
+/w/ELThreeBad.lean:807:29: error: Application type mismatch: The argument
+/w/ELThreeBad.lean:811:29: error: Application type mismatch: The argument
+/w/ELThreeBad.lean:813:75: error: Application type mismatch: The argument
+'ELSmall.el_three' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit 1

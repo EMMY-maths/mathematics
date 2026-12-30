@@ -1,0 +1,7 @@
+d=5 e=9 log|Res|=39  primes<=D: 0.418  (D,D^2.5]: 0.263  larger: 0.319
+d=8 e=13 log|Res|=121  primes<=D: 0.531  (D,D^2.5]: 0.127  larger: 0.342
+d=10 e=17 log|Res|=240  primes<=D: 0.561  (D,D^2.5]: 0.028  larger: 0.411
+d=12 e=20 log|Res|=373  primes<=D: 0.590  (D,D^2.5]: 0.097  larger: 0.313
+d=15 e=22 log|Res|=534  primes<=D: 0.682  (D,D^2.5]: 0.014  larger: 0.304
+d=20 e=24 log|Res|=803  primes<=D: 0.853  (D,D^2.5]: 0.023  larger: 0.124
+d=23 e=24 log|Res|=907  primes<=D: 1.000  (D,D^2.5]: 0.000  larger: 0.000

@@ -1,0 +1,8 @@
+P=100000 primes=200 D=30 sumT=0 perprime=0.000 pairs/prime=14.85 randomT=0.002
+P=100000 primes=200 D=60 sumT=2 perprime=0.010 pairs/prime=30.15 randomT=0.006
+P=100000 primes=200 D=120 sumT=5 perprime=0.025 pairs/prime=59.44 randomT=0.024
+P=100000 primes=200 D=250 sumT=20 perprime=0.100 pairs/prime=125.55 randomT=0.104
+P=100000 primes=200 D=500 sumT=80 perprime=0.400 pairs/prime=250.73 randomT=0.417
+P=100000 primes=200 D=1000 sumT=337 perprime=1.685 pairs/prime=498.02 randomT=1.667
+P=100000 primes=200 D=2000 sumT=1391 perprime=6.955 pairs/prime=987.72 randomT=6.667
+theta fit 1.9006207799257442

@@ -1,0 +1,13 @@
+big.c results, 30 Dec 2026, built with gcc -O2 in an offline container.
+
+selftest: p = 11 has a tie (11^2 divides the numerator of H_7); p = 13 has none. PASS.
+cross-check with witness.py: ties at 43 (H_29) and 1153 (H_297), none at 16843 or 19997. Agrees.
+
+crossing 20000 3:          last below 3: n=2196 h=2.999977806727877; first above: n=2197 h=3.000032829709898
+crossing 20000000000 4:    last below 4: n=3271539376 h=3.999999999987076; first above: n=3271539377 h=4.000000000000670
+
+degen 2500000001:  wolstenholme=ok ties=0   (non-degenerate; its window [p-1, 2p) contains 3271539377)
+degen 2000000011:  wolstenholme=ok ties=0   (a second, independent witness; window [p-1, 2p) also contains it)
+
+witness.py 5 3000:     failures none; ties at 11, 43, 1153 (none cancel)
+witness.py 3001 20000: failures none; no ties; largest v_p(H_{p-1}) = 3 at the Wolstenholme prime 16843

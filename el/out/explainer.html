@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The family tree that always dies out</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101412);--ink:light-dark(#15191a,#e8ece9);--mute:light-dark(#5d6663,#9aa5a0);--leaf:light-dark(#2b6f4e,#5fbf8c);--acc:light-dark(#c8371e,#ff7a5c);--band:light-dark(#eef5f0,#17221c);--line:light-dark(#d5ddd8,#2c3832)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;font-weight:600;line-height:1.1;margin:0 0 .5em}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:clamp(24px,3.4vw,34px);margin-top:.2em}h3{font-size:19px}
+p{max-width:68ch;margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding:40px 0 10px}
+.lede{font-size:18px;color:var(--mute);max-width:62ch}
+.hero{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px;align-items:center;padding-bottom:30px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+svg text{font-family:Inter,sans-serif}
+.band{background:var(--band);padding:44px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+section{padding:44px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.steps div b{display:block;font-family:"IBM Plex Serif",serif;font-size:20px;margin-bottom:4px}
+.row{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1.4fr);gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row.head{font-size:14px;color:var(--mute);padding-bottom:8px}
+@media(max-width:720px){.row{grid-template-columns:minmax(0,1fr);gap:4px}.row.head{display:none}}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;white-space:nowrap}
+.known{background:light-dark(#e4e7ea,#2a3035);color:var(--ink)}
+.ours{background:var(--acc);color:#fff}
+.neg{background:light-dark(#d8ece0,#1f3a2b);color:var(--ink)}
+.small{font-size:14px;color:var(--mute)}
+.big{font-family:"IBM Plex Serif",serif;font-size:clamp(28px,4vw,40px);color:var(--acc);line-height:1}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
+footer{padding:30px 0 50px;color:var(--mute);font-size:14px}
+code{font-size:15px}
+</style>
+</head>
+<body>
+<header class="wrap">
+<h1>The family tree that always dies out (as far as anyone can tell)</h1>
+<p class="lede">An open maths puzzle from 1991, explained without equations: what Claude rechecked, what turned out to be known already, and the one or two pieces that may be new.</p>
+</header>
+
+<div class="wrap hero">
+<svg id="tree" viewBox="0 0 1000 600" role="img" aria-label="Family tree for the prime 7: it starts at 6 and ends with 102728, six generations later"></svg>
+<div>
+<h2>The puzzle</h2>
+<p>Add up 1 + 1/2 + 1/3 + … + 1/n and write the answer as one fraction. These are the <b>harmonic numbers</b>. Pick a prime, say 7. For which n is the top of that fraction a multiple of 7?</p>
+<p>Those n form a family. Every member's "parent" is the member you get by chopping off its last digit when it is written in base 7. So each member can only have children among 7 candidates: 7×parent + 0, +1, … +6.</p>
+<p>For 7 the family is fully known: 13 members, and the last one is <b>102728</b>. After that, no more children, ever. <b>The conjecture: for every prime, the family eventually dies out.</b> Nobody has proved it.</p>
+</div>
+</div>
+
+<div class="band"><div class="wrap">
+<h2>Why it is hard</h2>
+<div class="steps">
+<div><b>Coin flips say yes</b>On average each member has about one child. A family tree like that, if the births were random, dies out with certainty. Boyd showed this in 1994.</div>
+<div><b>But the births aren't random</b>Each child is decided by an exact arithmetic rule. "Looks random" is not proof. One unlucky line of descendants could go on forever.</div>
+<div><b>Some families live long</b>For the prime 127 the family lasts <b>145 generations</b>, with 20 to 50 members at a time, before dying. For 1381, nobody has found the end yet.</div>
+<div><b>The proof gap</b>Experts can prove "almost no number is in the family". The conjecture needs "only finitely many". Nobody knows how to close that gap.</div>
+</div>
+</div></div>
+
+<section class="wrap">
+<h2>Scoreboard: what was found, and who had it first</h2>
+<p class="small">Checked against the 1991 paper, Boyd 1994, the 2025 paper by Carofiglio, Cherubini and Gambini, the integer sequence encyclopedia (OEIS), and a search of more than 50 later papers.</p>
+<div class="row head"><div>Finding</div><div>Status</div><div>Notes</div></div>
+<div id="score"></div>
+</section>
+
+<div class="band"><div class="wrap pair">
+<div>
+<h2>The Collatz connection</h2>
+<p><b>Collatz:</b> take any number. If it is even, halve it. If it is odd, triple it and add 1. Does every start end at 1? It's famous, unsolved, and tested past 2<sup>71</sup>.</p>
+<p>Run it backwards from 1 and you get a growing family tree. That's the same shape as our harmonic family tree: children chosen by a digit rule, a "coin flip" model that predicts the answer, and a proof stuck at "almost all" instead of "all".</p>
+<p>The step that makes each harmonic child is "add something, then divide by the prime". That is exactly the Collatz kind of step.</p>
+</div>
+<div>
+<h3>Has anyone linked the two before?</h3>
+<p class="big">No source found</p>
+<p>Searched: both Lagarias bibliographies of Collatz research, Siegel's papers, Tao's posts, 54 papers that cite the harmonic work, maths Q&amp;A sites, and the original 1991 and 1994 papers in full. Not one source cites both problems.</p>
+<p class="small">That isn't proof nobody has had the thought. It only means no published source makes the link.</p>
+</div>
+</div></div>
+
+<section class="wrap">
+<h2>What the measurements say</h2>
+<div class="steps">
+<div><b>No memory</b>A child's number of children doesn't depend on its parent's. For the prime 127 the average is 1.00 whatever the parent had. The coin-flip model passes this test.</div>
+<div><b>Two worlds, unlinked</b>Where a member sits in the tree and its hidden "state" behave independently (correlation −0.002 for 127). That fits the model, and it rules out an easy shortcut.</div>
+<div><b>No short cut through recent digits</b>A member's state is not fixed by its last few digits. The whole ancestry matters. That is why the problem resembles Collatz <i>run backwards</i>.</div>
+<div><b>On a knife edge</b>For 127, members average 0.999 children each, as close to exactly one as it gets. That is why its tree lives so long before dying.</div>
+</div>
+</section>
+
+<div class="band"><div class="wrap">
+<h2>What happens next</h2>
+<p><b>Machine-checked proof (done 27 December):</b> Lean, a program that checks every line of a proof, accepted the core of the step formula for every prime. A deliberately wrong copy, with one sign flipped, was rejected at exactly that spot.</p>
+<p><b>Next idea:</b> Collatz researchers count the backwards tree with chains of inequalities, level by level, to show it is <i>large</i>. The plan is to turn that method around to show a harmonic tree must be <i>empty</i> eventually.</p>
+<p class="small">Nothing here is called a discovery. "May be new" means "not found in the sources checked".</p>
+</div></div>
+
+<footer class="wrap">Sources: Eswarathasan &amp; Levine, Discrete Math. 91 (1991) 249–257 · Boyd, Experimental Math. 3 (1994) · Carofiglio, Cherubini &amp; Gambini, Bull. Aust. Math. Soc. (2025), arXiv 2503.15714 · OEIS A092103 · Lagarias, 3x+1 bibliographies, arXiv math/0309224 and math/0608208. Last updated 27 December 2026.</footer>
+
+<script>
+{
+const svg=document.getElementById('tree');
+// J(7): value, parent, last digit in base 7
+const N=[[6,null,6],[42,6,0],[48,6,6],[295,42,1],[299,42,5],[337,48,1],[341,48,5],[2096,299,3],[2390,341,3],[14675,2096,3],[16731,2390,1],[16735,2390,5],[102728,14675,3]];
+const X={6:500,42:310,48:690,295:200,299:420,337:580,341:800,2096:420,2390:800,14675:420,16731:690,16735:910,102728:420};
+const Y=v=>{let d=0,p=N.find(n=>n[0]===v);while(p[1]!==null){d++;p=N.find(n=>n[0]===p[1])}return 40+d*86};
+const hasKids=v=>N.some(n=>n[1]===v);
+let s='';
+for(const [v,p,r] of N) if(p!==null) s+=`<line x1="${X[p]}" y1="${Y(p)+16}" x2="${X[v]}" y2="${Y(v)-16}" stroke="var(--line)" stroke-width="2"/>`;
+for(const [v,p,r] of N){
+ const k=hasKids(v), last=v===102728;
+ s+=`<g><rect x="${X[v]-58}" y="${Y(v)-17}" width="116" height="34" rx="17" fill="${last?'var(--acc)':k?'var(--leaf)':'var(--bg)'}" stroke="${k||last?'none':'var(--leaf)'}" stroke-width="2"/>`+
+ `<text x="${X[v]}" y="${Y(v)+6}" text-anchor="middle" font-size="17" font-weight="600" fill="${k||last?'#fff':'var(--ink)'}">${v.toLocaleString('en-US')}</text>`+
+ (p!==null?`<text x="${X[v]+64}" y="${Y(v)-12}" font-size="13" fill="var(--mute)">+${r}</text>`:'')+`</g>`;
+}
+s+=`<text x="420" y="${Y(102728)+58}" text-anchor="middle" font-size="15" fill="var(--acc)">no more children: the family is extinct</text>`;
+s+=`<text x="20" y="28" font-size="14" fill="var(--mute)">prime 7 · each step down = 7 × parent + (small number)</text>`;
+svg.innerHTML=s;
+
+const rows=[
+ ['Rebuilt the known family trees (7, 11, 83, 127 and others)','known','Matches Boyd 1994 and the 2025 paper exactly. Shows the computer code is right.'],
+ ['Three wrong counts in Boyd\'s 1994 table (primes 19, 47, 59)','known','Real but already spotted: Max Alekseyev flagged them in the OEIS in 2012. Our values 25, 24, 23 match his.'],
+ ['The child-count rule: how many children a member gets depends on one hidden number','known','Rediscovered: it is Theorem 3.1 of the 1991 paper.'],
+ ['The pairing: children come in mirror pairs (+1 with +5, +0 with +6 for the prime 7)','known','Rediscovered: it is equation (5.8) of the 1991 paper. In the tree above, only the middle digit +3 has no partner.'],
+ ['The step formula: the exact rule that predicts each child\'s hidden number from its parent','ours','Not in any source checked. Tested on every parent and child for every prime tried (3,514 steps for 127), no misses. Its core is now machine-checked in Lean for every prime (taking Wolstenholme’s 1862 theorem as given).'],
+ ['Reading the tree as a Collatz-type map ("add, then divide by the prime")','ours','No source links the two problems.'],
+ ['No memory between generations; the two "worlds" are independent','ours','New measurements, not proofs. They support the coin-flip model.'],
+ ['Shortcut through recent digits','neg','Tested and failed. Useful anyway: it showed the right Collatz twin is the backwards tree.']
+];
+const lab={known:'Known before',ours:'May be new',neg:'Dead end (useful)'};
+document.getElementById('score').innerHTML=rows.map(([a,t,c])=>`<div class="row"><div><b>${a}</b></div><div><span class="tag ${t}">${lab[t]}</span></div><div class="small">${c}</div></div>`).join('');
+}
+</script>
+</body>
+</html>

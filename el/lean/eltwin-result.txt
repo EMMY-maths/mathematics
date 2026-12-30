@@ -1,0 +1,8 @@
+== ELTwinDescent
+'ELTwin.twin_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+== ELTwinDescentBad
+in the application
+  ih (par n) (hlt n hn)
+'ELTwin.twin_descent' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+exit 0

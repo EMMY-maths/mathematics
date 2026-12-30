@@ -1,0 +1,80 @@
+# p 11 D 35 kmax 55 tree init 0 s
+depth 1 members 3 total 3 secs 0
+depth 2 members 8 total 11 secs 0
+depth 3 members 10 total 21 secs 0
+depth 4 members 11 total 32 secs 0
+depth 5 members 18 total 50 secs 0
+depth 6 members 38 total 88 secs 0
+depth 7 members 24 total 112 secs 0
+depth 8 members 26 total 138 secs 0
+depth 9 members 27 total 165 secs 0
+depth 10 members 26 total 191 secs 0
+depth 11 members 35 total 226 secs 0
+depth 12 members 39 total 265 secs 0
+depth 13 members 33 total 298 secs 0
+depth 14 members 40 total 338 secs 0
+depth 15 members 40 total 378 secs 0
+depth 16 members 40 total 418 secs 0
+depth 17 members 32 total 450 secs 0
+depth 18 members 39 total 489 secs 0
+depth 19 members 47 total 536 secs 0
+depth 20 members 34 total 570 secs 0
+depth 21 members 20 total 590 secs 0
+depth 22 members 10 total 600 secs 0
+depth 23 members 12 total 612 secs 0
+depth 24 members 6 total 618 secs 0
+depth 25 members 4 total 622 secs 0
+depth 26 members 4 total 626 secs 0
+depth 27 members 4 total 630 secs 0
+depth 28 members 5 total 635 secs 0
+depth 29 members 3 total 638 secs 0
+DONE 11 total 638 depth 29 build 0 s
+# self-checks passed: T_k fixes k generations (k = (1, 2, 3, 5)); E = (h, T_(h+1)) fixes the whole subtree
+# negative control: x mod p^2 alone gives 147 members whose 2-generation subtree differs from an earlier one with the same key
+# depth members shapes shapesNL E E_NL kreq T_kreq klv T_klv T1 T2 T3 T5   (NL = non-leaf only; T_k = distinct (x mod p^k, n mod p^(k-1)))
+1 3 3 2 3 2 29 3 29 3 2 3 3 3
+2 8 5 4 6 4 28 8 28 8 5 8 8 8
+3 10 4 3 8 4 27 10 27 10 7 10 10 10
+4 11 6 5 9 5 26 11 26 11 6 11 11 11
+5 18 11 10 17 13 25 18 25 18 8 18 18 18
+6 38 11 10 17 10 24 38 24 38 10 38 38 38
+7 24 9 8 14 8 23 24 23 24 9 24 24 24
+8 26 9 8 16 11 22 26 22 26 9 26 26 26
+9 27 11 10 15 10 21 27 21 27 9 27 27 27
+10 26 13 12 19 13 20 26 20 26 10 25 26 26
+11 35 11 10 21 14 19 35 19 35 11 35 35 35
+12 39 13 12 19 12 18 39 18 39 11 39 39 39
+13 33 15 14 22 15 17 33 17 33 11 32 33 33
+14 40 14 13 23 16 16 40 16 40 11 40 40 40
+15 40 14 13 22 15 15 40 15 40 11 40 40 40
+16 40 13 12 19 12 14 40 14 40 11 40 40 40
+17 32 12 11 19 14 13 32 13 32 9 32 32 32
+18 39 14 13 21 14 12 39 12 39 11 38 39 39
+19 47 9 8 19 13 11 47 11 47 9 47 47 47
+20 34 6 5 13 7 10 34 10 34 8 34 34 34
+21 20 5 4 11 4 9 20 9 20 10 20 20 20
+22 10 5 4 7 4 8 10 8 10 6 10 10 10
+23 12 3 2 8 3 7 12 7 12 6 12 12 12
+24 6 2 1 5 1 6 6 6 6 5 6 6 6
+25 4 2 1 3 1 5 4 5 4 3 4 4 4
+26 4 3 2 4 2 4 4 4 4 3 4 4 4
+27 4 3 2 4 2 3 4 3 4 4 4 4 4
+28 5 2 1 5 1 2 5 2 5 5 5 5 5
+29 3 1 0 3 0 1 3 1 3 3 3 3 3
+# deeper half: depths 15..29, 300 members of 638
+# ratio T_kreq (primary): pooled 1.000 median 1.000 -> no collapse
+# ratio E per member (secondary): pooled 0.543 median 0.667 -> no collapse
+# ratio distinct subtree shapes (floor): pooled 0.313 median 0.350 -> COLLAPSE
+# ratio T_klv (levels.py lookahead): pooled 1.000 median 1.000 -> no collapse
+# ratio T_1 fixed: pooled 0.347 median 0.500, chance 0.366 -> COLLAPSE
+# ratio T_2 fixed: pooled 0.997 median 1.000, chance 0.988 -> no collapse
+# ratio T_3 fixed: pooled 1.000 median 1.000, chance 1.000 -> no collapse
+# ratio T_5 fixed: pooled 1.000 median 1.000, chance 1.000 -> no collapse
+# non-leaf only, shnl: pooled 0.840 (94 non-leaf members in the deeper half)
+# non-leaf only, Enl: pooled 0.989 (94 non-leaf members in the deeper half)
+# T_1: 11 distinct types, 11 occur at 2+ depths; ancestor-descendant repeats 672 (max gap 26)
+# T_2: 516 distinct types, 107 occur at 2+ depths; ancestor-descendant repeats 2 (max gap 12)
+# T_3: 638 distinct types, 0 occur at 2+ depths; ancestor-descendant repeats 0 (max gap 0)
+# T_5: 638 distinct types, 0 occur at 2+ depths; ancestor-descendant repeats 0 (max gap 0)
+# E: 222 classes, 20 occur at 2+ depths (ancestor-descendant repeats impossible: height drops by >= 1 each generation)
+# PASS MARK (primary T_kreq): NO COLLAPSE; secondary E: NO COLLAPSE

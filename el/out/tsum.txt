@@ -1,0 +1,14 @@
+P=2000 D=4 primes=247 sumT=0  /D^2=0.00  /D^4=0.0000  D^2/logP=2.1
+P=2000 D=6 primes=247 sumT=0  /D^2=0.00  /D^4=0.0000  D^2/logP=4.7
+P=2000 D=8 primes=247 sumT=2  /D^2=0.03  /D^4=0.0005  D^2/logP=8.4
+P=2000 D=12 primes=247 sumT=2  /D^2=0.01  /D^4=0.0001  D^2/logP=18.9
+P=8000 D=4 primes=855 sumT=0  /D^2=0.00  /D^4=0.0000  D^2/logP=1.8
+P=8000 D=6 primes=855 sumT=0  /D^2=0.00  /D^4=0.0000  D^2/logP=4.0
+P=8000 D=8 primes=855 sumT=0  /D^2=0.00  /D^4=0.0000  D^2/logP=7.1
+P=8000 D=12 primes=855 sumT=2  /D^2=0.01  /D^4=0.0001  D^2/logP=16.0
+P=32000 D=4 primes=2981 sumT=0  /D^2=0.00  /D^4=0.0000  D^2/logP=1.5
+P=32000 D=6 primes=2981 sumT=0  /D^2=0.00  /D^4=0.0000  D^2/logP=3.5
+P=32000 D=8 primes=2981 sumT=0  /D^2=0.00  /D^4=0.0000  D^2/logP=6.2
+P=32000 D=12 primes=2981 sumT=8  /D^2=0.06  /D^4=0.0004  D^2/logP=13.9
+
+[exited with code 0]

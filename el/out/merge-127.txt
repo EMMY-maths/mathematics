@@ -1,0 +1,312 @@
+# p 127 D 145 kmax 165 tree init 1 s
+depth 1 members 1 total 1 secs 1
+depth 2 members 2 total 3 secs 1
+depth 3 members 4 total 7 secs 1
+depth 4 members 6 total 13 secs 1
+depth 5 members 4 total 17 secs 1
+depth 6 members 4 total 21 secs 1
+depth 7 members 8 total 29 secs 1
+depth 8 members 10 total 39 secs 1
+depth 9 members 12 total 51 secs 1
+depth 10 members 14 total 65 secs 1
+depth 11 members 18 total 83 secs 1
+depth 12 members 25 total 108 secs 1
+depth 13 members 18 total 126 secs 1
+depth 14 members 16 total 142 secs 1
+depth 15 members 18 total 160 secs 1
+depth 16 members 30 total 190 secs 1
+depth 17 members 35 total 225 secs 1
+depth 18 members 38 total 263 secs 1
+depth 19 members 36 total 299 secs 1
+depth 20 members 26 total 325 secs 1
+depth 21 members 34 total 359 secs 1
+depth 22 members 36 total 395 secs 1
+depth 23 members 30 total 425 secs 1
+depth 24 members 53 total 478 secs 1
+depth 25 members 46 total 524 secs 1
+depth 26 members 36 total 560 secs 1
+depth 27 members 24 total 584 secs 1
+depth 28 members 26 total 610 secs 1
+depth 29 members 25 total 635 secs 1
+depth 30 members 30 total 665 secs 1
+depth 31 members 34 total 699 secs 1
+depth 32 members 26 total 725 secs 1
+depth 33 members 34 total 759 secs 1
+depth 34 members 26 total 785 secs 1
+depth 35 members 26 total 811 secs 1
+depth 36 members 18 total 829 secs 1
+depth 37 members 28 total 857 secs 1
+depth 38 members 34 total 891 secs 1
+depth 39 members 35 total 926 secs 1
+depth 40 members 46 total 972 secs 1
+depth 41 members 40 total 1012 secs 1
+depth 42 members 40 total 1052 secs 1
+depth 43 members 42 total 1094 secs 1
+depth 44 members 40 total 1134 secs 1
+depth 45 members 32 total 1166 secs 2
+depth 46 members 25 total 1191 secs 2
+depth 47 members 26 total 1217 secs 2
+depth 48 members 21 total 1238 secs 2
+depth 49 members 19 total 1257 secs 2
+depth 50 members 22 total 1279 secs 2
+depth 51 members 20 total 1299 secs 2
+depth 52 members 16 total 1315 secs 2
+depth 53 members 10 total 1325 secs 2
+depth 54 members 10 total 1335 secs 2
+depth 55 members 14 total 1349 secs 2
+depth 56 members 19 total 1368 secs 2
+depth 57 members 16 total 1384 secs 2
+depth 58 members 16 total 1400 secs 2
+depth 59 members 16 total 1416 secs 2
+depth 60 members 19 total 1435 secs 2
+depth 61 members 26 total 1461 secs 2
+depth 62 members 37 total 1498 secs 2
+depth 63 members 26 total 1524 secs 2
+depth 64 members 20 total 1544 secs 2
+depth 65 members 22 total 1566 secs 2
+depth 66 members 20 total 1586 secs 2
+depth 67 members 22 total 1608 secs 2
+depth 68 members 24 total 1632 secs 2
+depth 69 members 24 total 1656 secs 2
+depth 70 members 18 total 1674 secs 2
+depth 71 members 31 total 1705 secs 2
+depth 72 members 42 total 1747 secs 2
+depth 73 members 26 total 1773 secs 2
+depth 74 members 28 total 1801 secs 2
+depth 75 members 22 total 1823 secs 2
+depth 76 members 24 total 1847 secs 2
+depth 77 members 30 total 1877 secs 2
+depth 78 members 26 total 1903 secs 2
+depth 79 members 30 total 1933 secs 2
+depth 80 members 26 total 1959 secs 2
+depth 81 members 40 total 1999 secs 2
+depth 82 members 34 total 2033 secs 2
+depth 83 members 41 total 2074 secs 2
+depth 84 members 36 total 2110 secs 2
+depth 85 members 40 total 2150 secs 2
+depth 86 members 33 total 2183 secs 2
+depth 87 members 34 total 2217 secs 2
+depth 88 members 50 total 2267 secs 2
+depth 89 members 46 total 2313 secs 2
+depth 90 members 47 total 2360 secs 2
+depth 91 members 34 total 2394 secs 2
+depth 92 members 32 total 2426 secs 2
+depth 93 members 40 total 2466 secs 2
+depth 94 members 44 total 2510 secs 2
+depth 95 members 34 total 2544 secs 2
+depth 96 members 40 total 2584 secs 2
+depth 97 members 36 total 2620 secs 2
+depth 98 members 31 total 2651 secs 2
+depth 99 members 34 total 2685 secs 2
+depth 100 members 28 total 2713 secs 2
+depth 101 members 36 total 2749 secs 2
+depth 102 members 34 total 2783 secs 2
+depth 103 members 26 total 2809 secs 2
+depth 104 members 25 total 2834 secs 2
+depth 105 members 23 total 2857 secs 2
+depth 106 members 30 total 2887 secs 2
+depth 107 members 46 total 2933 secs 2
+depth 108 members 29 total 2962 secs 2
+depth 109 members 24 total 2986 secs 2
+depth 110 members 36 total 3022 secs 2
+depth 111 members 34 total 3056 secs 2
+depth 112 members 40 total 3096 secs 2
+depth 113 members 39 total 3135 secs 2
+depth 114 members 30 total 3165 secs 2
+depth 115 members 35 total 3200 secs 2
+depth 116 members 40 total 3240 secs 2
+depth 117 members 32 total 3272 secs 2
+depth 118 members 32 total 3304 secs 2
+depth 119 members 26 total 3330 secs 2
+depth 120 members 14 total 3344 secs 2
+depth 121 members 14 total 3358 secs 2
+depth 122 members 8 total 3366 secs 2
+depth 123 members 6 total 3372 secs 2
+depth 124 members 8 total 3380 secs 2
+depth 125 members 10 total 3390 secs 2
+depth 126 members 4 total 3394 secs 2
+depth 127 members 8 total 3402 secs 2
+depth 128 members 8 total 3410 secs 2
+depth 129 members 6 total 3416 secs 2
+depth 130 members 2 total 3418 secs 2
+depth 131 members 2 total 3420 secs 2
+depth 132 members 2 total 3422 secs 2
+depth 133 members 2 total 3424 secs 2
+depth 134 members 4 total 3428 secs 2
+depth 135 members 2 total 3430 secs 2
+depth 136 members 2 total 3432 secs 2
+depth 137 members 4 total 3436 secs 2
+depth 138 members 6 total 3442 secs 2
+depth 139 members 13 total 3455 secs 2
+depth 140 members 14 total 3469 secs 2
+depth 141 members 14 total 3483 secs 2
+depth 142 members 14 total 3497 secs 2
+depth 143 members 10 total 3507 secs 2
+depth 144 members 6 total 3513 secs 2
+depth 145 members 2 total 3515 secs 2
+DONE 127 total 3515 depth 145 build 2 s
+# self-checks passed: T_k fixes k generations (k = (1, 2, 3, 5)); E = (h, T_(h+1)) fixes the whole subtree
+# negative control: x mod p^2 alone gives 143 members whose 2-generation subtree differs from an earlier one with the same key
+# depth members shapes shapesNL E E_NL kreq T_kreq klv T_klv T1 T2 T3 T5   (NL = non-leaf only; T_k = distinct (x mod p^k, n mod p^(k-1)))
+1 1 1 1 1 1 145 1 145 1 1 1 1 1
+2 2 2 2 2 2 144 2 144 2 1 2 2 2
+3 4 4 3 4 3 143 4 143 4 4 4 4 4
+4 6 3 2 6 2 142 6 142 6 6 6 6 6
+5 4 3 2 4 2 141 4 141 4 4 4 4 4
+6 4 3 2 4 2 140 4 140 4 4 4 4 4
+7 8 5 4 8 4 139 8 139 8 8 8 8 8
+8 10 7 6 9 6 138 10 138 10 9 10 10 10
+9 12 7 6 12 6 137 12 137 12 12 12 12 12
+10 14 9 8 13 8 136 14 136 14 12 14 14 14
+11 18 11 10 18 11 135 18 135 18 16 18 18 18
+12 25 10 9 24 9 134 25 134 25 23 25 25 25
+13 18 9 8 17 8 133 18 133 18 17 18 18 18
+14 16 7 6 16 6 132 16 132 16 16 16 16 16
+15 18 9 8 18 8 131 18 131 18 17 18 18 18
+16 30 15 14 28 14 130 30 130 30 28 30 30 30
+17 35 18 17 34 17 129 35 129 35 33 35 35 35
+18 38 17 16 32 16 128 38 128 38 30 38 38 38
+19 36 12 11 31 11 127 36 127 36 31 36 36 36
+20 26 16 15 26 15 126 26 126 26 24 26 26 26
+21 34 18 17 31 18 125 34 125 34 29 34 34 34
+22 36 15 14 31 14 124 36 124 36 29 36 36 36
+23 30 25 24 30 24 123 30 123 30 26 30 30 30
+24 53 22 21 46 21 122 53 122 53 44 53 53 53
+25 46 18 17 40 17 121 46 121 46 40 46 46 46
+26 36 13 12 32 12 120 36 120 36 32 36 36 36
+27 24 14 13 23 13 119 24 119 24 22 24 24 24
+28 26 13 12 25 12 118 26 118 26 25 26 26 26
+29 25 12 11 23 11 117 25 117 25 21 25 25 25
+30 30 14 13 30 14 116 30 116 30 28 30 30 30
+31 34 14 13 29 13 115 34 115 34 28 34 34 34
+32 26 15 14 24 14 114 26 114 26 24 26 26 26
+33 34 14 13 30 13 113 34 113 34 28 34 34 34
+34 26 12 11 26 12 112 26 112 26 24 26 26 26
+35 26 10 9 24 9 111 26 111 26 24 26 26 26
+36 18 14 13 18 13 110 18 110 18 16 18 18 18
+37 28 15 14 27 14 109 28 109 28 25 28 28 28
+38 34 16 15 30 15 108 34 108 34 28 34 34 34
+39 35 19 18 34 18 107 35 107 35 32 35 35 35
+40 46 18 17 43 18 106 46 106 46 39 46 46 46
+41 40 18 17 38 18 105 40 105 40 35 40 40 40
+42 40 19 18 37 18 104 40 104 40 36 40 40 40
+43 42 17 16 37 16 103 42 103 42 36 42 42 42
+44 40 17 16 36 16 102 40 102 40 36 40 40 40
+45 32 13 12 28 12 101 32 101 32 27 32 32 32
+46 25 14 13 22 13 100 25 100 25 19 25 25 25
+47 26 12 11 24 11 99 26 99 26 21 26 26 26
+48 21 10 9 19 9 98 21 98 21 19 21 21 21
+49 19 11 10 19 10 97 19 97 19 16 19 19 19
+50 22 11 10 21 10 96 22 96 22 20 22 22 22
+51 20 9 8 18 8 95 20 95 20 18 20 20 20
+52 16 6 5 16 5 94 16 94 16 16 16 16 16
+53 10 6 5 10 5 93 10 93 10 10 10 10 10
+54 10 8 7 10 7 92 10 92 10 8 10 10 10
+55 14 11 10 13 10 91 14 91 14 13 14 14 14
+56 19 9 8 19 8 90 19 90 19 19 19 19 19
+57 16 8 7 16 7 89 16 89 16 15 16 16 16
+58 16 9 8 16 8 88 16 88 16 16 16 16 16
+59 16 10 9 15 10 87 16 87 16 13 16 16 16
+60 19 11 10 19 10 86 19 86 19 18 19 19 19
+61 26 15 14 25 14 85 26 85 26 23 26 26 26
+62 37 12 11 35 12 84 37 84 37 32 37 37 37
+63 26 9 8 24 9 83 26 83 26 23 26 26 26
+64 20 11 10 19 10 82 20 82 20 19 20 20 20
+65 22 11 10 19 10 81 22 81 22 19 22 22 22
+66 20 10 9 20 9 80 20 80 20 18 20 20 20
+67 22 9 8 21 8 79 22 79 22 21 22 22 22
+68 24 12 11 22 11 78 24 78 24 21 24 24 24
+69 24 9 8 23 8 77 24 77 24 23 24 24 24
+70 18 16 15 18 15 76 18 76 18 16 18 18 18
+71 31 19 18 30 18 75 31 75 31 28 31 31 31
+72 42 13 12 37 12 74 42 74 42 34 42 42 42
+73 26 14 13 25 13 73 26 73 26 22 26 26 26
+74 28 12 11 26 11 72 28 72 28 23 28 28 28
+75 22 13 12 21 12 71 22 71 22 20 22 22 22
+76 24 16 15 23 15 70 24 70 24 21 24 24 24
+77 30 13 12 27 12 69 30 69 30 27 30 30 30
+78 26 14 13 26 13 68 26 68 26 26 26 26 26
+79 30 10 9 29 9 67 30 67 30 29 30 30 30
+80 26 18 17 24 17 66 26 66 26 22 26 26 26
+81 40 14 13 36 13 65 40 65 40 35 40 40 40
+82 34 19 18 30 18 64 34 64 34 29 34 34 34
+83 41 16 15 36 15 63 41 63 41 33 41 41 41
+84 36 17 16 32 18 62 36 62 36 29 36 36 36
+85 40 17 16 37 16 61 40 61 40 37 40 40 40
+86 33 16 15 32 15 60 33 60 33 29 33 33 33
+87 34 22 21 32 21 59 34 59 34 31 34 34 34
+88 50 22 21 44 22 58 50 58 50 40 50 50 50
+89 46 24 23 45 23 57 46 57 46 43 46 46 46
+90 47 17 16 43 16 56 47 56 47 43 47 47 47
+91 34 16 15 31 15 55 34 55 34 27 34 34 34
+92 32 17 16 31 16 54 32 54 32 29 32 32 32
+93 40 17 16 35 16 53 40 53 40 33 40 40 40
+94 44 18 17 40 17 52 44 52 44 38 44 44 44
+95 34 15 14 33 14 51 34 51 34 30 34 34 34
+96 40 18 17 37 18 50 40 50 40 33 40 40 40
+97 36 17 16 36 16 49 36 49 36 32 36 36 36
+98 31 18 17 28 17 48 31 48 31 26 31 31 31
+99 34 15 14 30 14 47 34 47 34 28 34 34 34
+100 28 18 17 27 17 46 28 46 28 25 28 28 28
+101 36 16 15 33 16 45 36 45 36 31 36 36 36
+102 34 13 12 29 12 44 34 44 34 28 34 34 34
+103 26 14 13 25 13 43 26 43 26 22 26 26 26
+104 25 13 12 24 12 42 25 42 25 24 25 25 25
+105 23 14 13 23 13 41 23 41 23 20 23 23 23
+106 30 17 16 29 17 40 30 40 30 25 30 30 30
+107 46 14 13 40 13 39 46 39 46 39 46 46 46
+108 29 13 12 25 12 38 29 38 29 24 29 29 29
+109 24 16 15 23 15 37 24 37 24 21 24 24 24
+110 36 18 17 35 17 36 36 36 36 33 36 36 36
+111 34 17 16 32 16 35 34 35 34 29 34 34 34
+112 40 21 20 37 20 34 40 34 40 32 40 40 40
+113 39 15 14 36 14 33 39 33 39 33 39 39 39
+114 30 19 18 29 18 32 30 32 30 27 30 30 30
+115 35 20 19 33 19 31 35 31 35 29 35 35 35
+116 40 16 15 36 15 30 40 30 40 35 40 40 40
+117 32 14 13 31 13 29 32 29 32 29 32 32 32
+118 32 13 12 30 12 28 32 28 32 29 32 32 32
+119 26 8 7 25 7 27 26 27 26 23 26 26 26
+120 14 8 7 14 7 26 14 26 14 14 14 14 14
+121 14 5 4 14 4 25 14 25 14 14 14 14 14
+122 8 4 3 7 3 24 8 24 8 7 8 8 8
+123 6 5 4 6 4 23 6 23 6 6 6 6 6
+124 8 5 4 8 4 22 8 22 8 8 8 8 8
+125 10 3 2 9 2 21 10 21 10 9 10 10 10
+126 4 4 4 4 4 20 4 20 4 4 4 4 4
+127 8 5 4 8 4 19 8 19 8 8 8 8 8
+128 8 4 3 8 3 18 8 18 8 8 8 8 8
+129 6 2 1 5 1 17 6 17 6 5 6 6 6
+130 2 2 1 2 1 16 2 16 2 2 2 2 2
+131 2 2 1 2 1 15 2 15 2 2 2 2 2
+132 2 2 1 2 1 14 2 14 2 2 2 2 2
+133 2 2 2 2 2 13 2 13 2 2 2 2 2
+134 4 2 1 4 1 12 4 12 4 4 4 4 4
+135 2 2 1 2 1 11 2 11 2 2 2 2 2
+136 2 2 2 2 2 10 2 10 2 2 2 2 2
+137 4 3 2 4 2 9 4 9 4 4 4 4 4
+138 6 4 3 6 3 8 6 8 6 6 6 6 6
+139 13 8 7 13 7 7 13 7 13 13 13 13 13
+140 14 8 7 14 7 6 14 6 14 14 14 14 14
+141 14 7 6 14 6 5 14 5 14 14 14 14 14
+142 14 6 5 13 5 4 14 4 14 13 14 14 14
+143 10 5 4 10 4 3 10 3 10 9 10 10 10
+144 6 2 1 6 1 2 6 2 6 6 6 6 6
+145 2 1 0 1 0 1 1 1 1 1 2 2 2
+# deeper half: depths 73..145, 1768 members of 3515
+# ratio T_kreq (primary): pooled 0.999 median 1.000 -> no collapse
+# ratio E per member (secondary): pooled 0.934 median 0.962 -> no collapse
+# ratio distinct subtree shapes (floor): pooled 0.485 median 0.500 -> COLLAPSE
+# ratio T_klv (levels.py lookahead): pooled 0.999 median 1.000 -> no collapse
+# ratio T_1 fixed: pooled 0.878 median 0.900, chance 0.887 -> no collapse
+# ratio T_2 fixed: pooled 1.000 median 1.000, chance 1.000 -> no collapse
+# ratio T_3 fixed: pooled 1.000 median 1.000, chance 1.000 -> no collapse
+# ratio T_5 fixed: pooled 1.000 median 1.000, chance 1.000 -> no collapse
+# non-leaf only, shnl: pooled 0.992 (793 non-leaf members in the deeper half)
+# non-leaf only, Enl: pooled 1.000 (793 non-leaf members in the deeper half)
+# T_1: 127 distinct types, 127 occur at 2+ depths; ancestor-descendant repeats 1959 (max gap 139)
+# T_2: 3515 distinct types, 0 occur at 2+ depths; ancestor-descendant repeats 0 (max gap 0)
+# T_3: 3515 distinct types, 0 occur at 2+ depths; ancestor-descendant repeats 0 (max gap 0)
+# T_5: 3515 distinct types, 0 occur at 2+ depths; ancestor-descendant repeats 0 (max gap 0)
+# E: 1656 classes, 70 occur at 2+ depths (ancestor-descendant repeats impossible: height drops by >= 1 each generation)
+# PASS MARK (primary T_kreq): NO COLLAPSE; secondary E: NO COLLAPSE

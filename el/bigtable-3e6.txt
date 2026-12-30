@@ -1,0 +1,19 @@
+M record 5 2
+Z record 5 1
+M record 11 4
+Z record 11 3
+M record 37 6
+M record 109 8
+Z record 109 7
+M record 179 10
+M record 659 12
+Z record 2113 9
+M record 3491 14
+M record 7951 16
+M record 64937 18
+M record 111863 20
+Z record 180811 13
+M record 2978303 22
+M distribution [(2, 2), (3, 1), (4, 17), (5, 2), (6, 76), (8, 615), (10, 6164), (11, 2), (12, 66144), (13, 2), (14, 125656), (16, 17039), (18, 1036), (20, 57), (22, 1)]
+Z distribution [(1, 131519), (3, 66009), (4, 2), (5, 16170), (7, 2701), (9, 370), (11, 42), (13, 1)]
+primes 216814 seconds 6230

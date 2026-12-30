@@ -1,0 +1,15 @@
+== ELSmall
+'ELSmall.parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELSmall.J3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ELSmall.J5' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0
+== ELSmallBad
+'ELSmall.parent' depends on axioms: [propext, Classical.choice, Quot.sound]
+/w/ELSmallBad.lean:175:8: error: unsolved goals
+case neg.inr.inr.inl
+ih : ∀ m < 22, 1 ≤ m → ↑3 ∣ (harmonic m).num → m = 2 ∨ m = 7
+hn : 1 ≤ 22
+hs : ¬22 < 3
+hm : ↑3 ∣ (harmonic (22 / 3)).num
+hm1 : 1 ≤ 22 / 3
+exit 1
