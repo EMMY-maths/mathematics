@@ -126,6 +126,11 @@ All three were computed for n <= 20000 by `padic.py`. A stronger rule mod 25 was
 n = 2500; see [Dead ends](#dead-ends) below. The 3- and 5-adic rules come from the scaling p^a H_{p^a m} = H_m (mod p^2) and
 from the known small sets J_3 and J_5. Written proofs are still to do.
 
+## A longer window (1 Jan 2027)
+
+The window above extends to p-1 <= n <= p r(p) - 1, and a density of good primes would suffice in place of
+every prime. See [long-window/](long-window/). The density condition is open.
+
 ## Dead ends
 
 - A proposed rule mod 25, 25 h_2(n) = 3 N_4 + 15 N_24 (mod 25), is false. At n = 2500 it predicts v_5 = -1,

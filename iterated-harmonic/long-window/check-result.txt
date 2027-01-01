@@ -1,0 +1,55 @@
+=== B0. cross-check small_range against exact fractions, primes 3..199 ===
+ok: v_p(H_k), r(p), v_p(h_2(p-1)) agree with exact Fractions for all primes 5 <= p < 200
+
+=== A0. cross-check padic_run against exact fractions, n <= 200 ===
+ok: padic_run valuations of H_k and h_2(k) agree with exact Fractions for p in 5,7,11,13, k <= 200
+
+=== A1. Claim (1): window [p-1, p r(p)) for primes 5 <= p <= 60, n <= 20000 ===
+ p  r(p)  v_p(h2(p-1))  window_end  checked_to  result | first n>=p-1 where v_p changes | broken: min v_p(T_k), k in [p, p r(p)+p)
+  5     4     -2           19         19  PASS | 2500 | -2 at k=20
+  7     6     -2           41         41  PASS | None | -2 at k=42
+ 11     3     -2           32         32  PASS | 848 | -1 at k=33
+ 13    12     -2          155        155  PASS | None | -2 at k=156
+ 17    16     -2          271        271  PASS | None | -2 at k=272
+ 19    18     -2          341        341  PASS | None | -2 at k=342
+ 23    22     -2          505        505  PASS | None | -2 at k=506
+ 29    13     -2          376        376  PASS | None | -1 at k=377
+ 31    30     -2          929        929  PASS | None | -2 at k=930
+ 37    17     -2          628        628  PASS | None | -1 at k=629
+ 41    40     -2         1639       1639  PASS | None | -2 at k=1640
+ 43    13     -2          558        558  PASS | None | -1 at k=559
+ 47    46     -2         2161       2161  PASS | None | -2 at k=2162
+ 53    22     -2         1165       1165  PASS | None | -1 at k=1166
+ 59    58     -2         3421       3421  PASS | None | -2 at k=3422
+
+=== B1. r(p) for all primes 3 <= p <= 20000 vs log p; goodness; N2 ===
+10 smallest r(p)/log p: [(7129, 9, 1.014), (137, 5, 1.016), (761, 8, 1.206), (11, 3, 1.251), (863, 11, 1.627), (8431, 16, 1.77), (919, 13, 1.905), (509, 12, 1.925), (1117, 14, 1.995), (1049, 14, 2.013)]
+min r(p) over p > 1000: (9, 7129)
+primes with r(p) <= 10: [(5, 4), (7, 6), (11, 3), (61, 10), (137, 5), (761, 8), (7129, 9)]
+violations of log p <= psi(r) + log(1+log r): []
+primes 5..20000 with v_p(h2(p-1)) >= 0 (bad): []
+primes with N2(p) > 0: [(11, 1), (43, 1), (1153, 1)]
+primes with E_p >= 3 (Wolstenholme-type): [(16843, 3)]
+
+=== B2. Claim (3) counts for x up to 20000 ===
+   x    pi(x)  sumN2  G(x)  (1+d)x/log^2x(d=0)
+   100     25     2     24        4.7
+  1000    168     2    167       21.0
+  5000    669     3    668       68.9
+ 10000   1229     3   1228      117.9
+ 20000   2262     3   2261      203.9
+
+=== B3. coverage by windows of good primes <= 20000 ===
+every 2 <= n < 399860012 lies in [p-1, p r(p)) for some good prime p <= 20000 (computed)
+
+=== C. Claim (4): 25 h2(n) mod 5 = 3 L(n), and the mod 25 refinement, 4 <= n <= 20000 ===
+tested n = 4..20000 (19997 values). mod 5 law failures: []; mod 25 refinement failures: []
+broken variant 25 h2(n) = 3(L(n)+1) mod 5 fails at 19997 of 19997 n (should be all)
+
+=== D. explicit threshold for Theorem 3E (grid in L = log n) ===
+R(L) nonincreasing on grid for L >= 20: True ; R at L=20,50,100,1000,10000: [1.7103, 1.3078, 1.1663, 1.0223, 1.0029]
+delta=1.0: R(L) < 1+delta for all grid L > 13.7 (n > e^that)
+delta=0.5: R(L) < 1+delta for all grid L > 29.2 (n > e^that)
+delta=0.2: R(L) < 1+delta for all grid L > 81.1 (n > e^that)
+delta=0.1: R(L) < 1+delta for all grid L > 178.6 (n > e^that)
+delta=0.05: R(L) < 1+delta for all grid L > 395.8 (n > e^that)
