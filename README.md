@@ -1,5 +1,9 @@
 # EMMY: Exploring Maths, Mistakes and Yields
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25875700.svg)](https://doi.org/10.5281/zenodo.25875700)
+
+Archived on Zenodo; release v1.0.0 (1 Jan 2027) has DOI 10.5281/zenodo.25875700.
+
 EMMY is an open notebook of attempts on open problems in mathematics (mostly number theory so far), done with AI help and
 checked by computer where possible. It is named after Emmy Noether. It keeps the failures as well
 as the results: dead ends, refuted ideas and wrong proofs that a checker rejected are kept here.
