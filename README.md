@@ -23,11 +23,14 @@ as the results: dead ends, refuted ideas and wrong proofs that a checker rejecte
   Scripts, their outputs ([el/out/README.md](el/out/README.md) says which script made each file),
   literature notes (the LIT-*.md files, with credit to what is already known) and
   [el/NOTES.md](el/NOTES.md), the rough working notes. [el/twins/](el/twins/): the shifted-sum families.
+  [el/p1381/](el/p1381/): the tree of p = 1381, with predictions written before the checks.
 - [lean/](lean/): Lean 4 proofs, each with a "Bad" copy altered so that the same proof must fail.
   [lean/README.md](lean/README.md) lists what each file proves, how to check them, and the results.
 - [iterated-harmonic/](iterated-harmonic/): started 30 Dec 2026. The iterated harmonic numbers conjecture
   (Ash, Ash, Ash and Plaza, arXiv 2303.02832): DeepMind's Lean statement of it (unchanged), a reduction for
-  j = 2, and a computed range with no integer values below 1.89 x 10^23.
+  j = 2, a computed range with no integer values below 1.89 x 10^23, and
+  [iterated-harmonic/long-window/](iterated-harmonic/long-window/): a longer window (checked in Lean) and a density
+  condition that would settle j = 2.
 - [lebesgue/](lebesgue/): an independent verifier for a published computer certificate of the lower bound
   0.8385 in Lebesgue's universal covering problem, with planted-fault tests.
 
