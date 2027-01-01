@@ -1,6 +1,6 @@
 # EMMY: Exploring Maths, Mistakes and Yields
 
-EMMY is an open notebook of attempts on open problems in number theory, done with AI help and
+EMMY is an open notebook of attempts on open problems in mathematics (mostly number theory so far), done with AI help and
 checked by computer where possible. It is named after Emmy Noether. It keeps the failures as well
 as the results: dead ends, refuted ideas and wrong proofs that a checker rejected are kept here.
 
