@@ -1,0 +1,11 @@
+target 838500 blocks 564 roots 12
+roots tile the base domain
+bodies, stadium cut-offs and clearances ok (1s)
+R3 cut-off at rho1 ok, min excess 5.603e-04 (22s)
+block 0 traversed: {"links": 174422, "leaves": 2522303}; leaves checked so far 2482000; 874s
+block 1 traversed: {"links": 25863, "leaves": 946997}; leaves checked so far 3428803; 1092s
+block 2 traversed: {"links": 42864, "leaves": 911172}; leaves checked so far 4340300; 1319s
+block 12 traversed: {"links": 147923, "leaves": 800630}; leaves checked so far 5140972; 1555s
+block 15 traversed: {"links": 96906, "leaves": 596211}; leaves checked so far 5737102; 1791s
+block 3 traversed: {"links": 28782, "leaves": 553315}; leaves checked so far 6290313; 1978s
+block 104 traversed: {"leaves": 1506221}; leaves checked so far 7796628; 2137s

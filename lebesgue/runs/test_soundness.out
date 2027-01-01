@@ -1,0 +1,10 @@
+block 4 leaves 200 {'poly_vs_direct': 6.661338147750939e-16, 'bound_minus_val': -0.002870376579798025, 'fan_minus_hull': -0.011142829953378897}
+block 5 leaves 274 {'poly_vs_direct': 6.661338147750939e-16, 'bound_minus_val': -0.0012134507034560205, 'fan_minus_hull': -0.0075027727054368665}
+block 6 leaves 215 {'poly_vs_direct': 6.661338147750939e-16, 'bound_minus_val': -0.0012134507034560205, 'fan_minus_hull': -0.0075027727054368665}
+block 7 leaves 280 {'poly_vs_direct': 6.661338147750939e-16, 'bound_minus_val': -0.0012134507034560205, 'fan_minus_hull': -0.005447272259124558}
+block 20 leaves 300 {'poly_vs_direct': 7.056306974988883e-16, 'bound_minus_val': -0.0012134507034560205, 'fan_minus_hull': -0.00025146848867829696}
+block 100 leaves 300 {'poly_vs_direct': 8.881784197001252e-16, 'bound_minus_val': -0.0012134507034560205, 'fan_minus_hull': -0.00025146848867829696}
+block 300 leaves 300 {'poly_vs_direct': 8.881784197001252e-16, 'bound_minus_val': -0.0012134507034560205, 'fan_minus_hull': -8.075179914790453e-05}
+poses checked 9345 worst {'poly_vs_direct': 8.881784197001252e-16, 'bound_minus_val': -0.0012134507034560205, 'fan_minus_hull': -8.075179914790453e-05}
+R3: G(0) = 0.825711, min G on |t|=rho1 = 0.839071, target 0.838500
+SOUND

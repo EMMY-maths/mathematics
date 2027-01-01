@@ -23,6 +23,8 @@ as the results: dead ends, refuted ideas and wrong proofs that a checker rejecte
 - [iterated-harmonic/](iterated-harmonic/): started 30 Dec 2026. The iterated harmonic numbers conjecture
   (Ash, Ash, Ash and Plaza, arXiv 2303.02832): DeepMind's Lean statement of it (unchanged), a reduction for
   j = 2, and a computed range with no integer values below 1.89 x 10^23.
+- [lebesgue/](lebesgue/): an independent verifier for a published computer certificate of the lower bound
+  0.8385 in Lebesgue's universal covering problem, with planted-fault tests.
 
 Rough material is marked as such: NOTES.md files are working notes, and
 [el/out/explainer.html](el/out/explainer.html) is a plain-language snapshot from 27 Dec 2026 whose labels

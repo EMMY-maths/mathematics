@@ -69,6 +69,18 @@ h_1(n) = H_n and h_j(n) = sum_{k<=n} 1/(k h_1(k) h_2(k) ... h_{j-1}(k)); so h_2(
 These two repositories are not refereed, and we have not checked their Lean code ourselves. We found them on
 30 Dec 2026, after our own work was done; we keep ours as an independent check.
 
+## Lebesgue's universal cover ([lebesgue/](lebesgue/))
+
+| Result | Label | Where |
+|---|---|---|
+| The 0.8385 lower-bound certificate of R. Blanco Gomez (27 Dec 2026, doi:10.5281/zenodo.25687152, not refereed) passes our own verifier, written from its documents and not from its code: all 564 blocks and 59,356,789 leaves. All 7 planted faults are rejected. The cut-off and reduction lemmas are pen-and-paper | Known (their result); Computed (our independent check) | [lebesgue/README.md](lebesgue/README.md) |
+
+## Square packing (11 and 17 unit squares)
+
+| Result | Label | Where |
+|---|---|---|
+| The upper bounds in DeepMind formal-conjectures (side 3.877084 for 11 squares, 4.6756 for 17) have kernel-only Lean proofs in [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents); both cases were reported solved in 2026 with the old records (Trump 1979, Bidwell 1998) as the answer. We rebuilt their files (they check) and wrote our own proofs, which also check; ours add nothing new, so they are not published | Known | none |
+
 ## What failed
 
 Wrong turns are kept on purpose: [el/DEAD-ENDS.md](el/DEAD-ENDS.md) and the "Dead ends" section of

@@ -1,0 +1,11 @@
+control block 4: {'checked': 600, 'leaves': 600}
+tightest leaf 472 quick bound 0.8350768, sampled fan min 0.8458646, planted target 845865
+corrupt witnesses, block 4 leaf 10                      rejected: leaf not proved: block 4 leaf 10 offset 475 box [(0, 2), (0, 2), (1, 2), (3, 8), (3, 8), (0, 8), (1, 4), (1, 4), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)]
+target 845865/10^6 for block 4 leaf 472 (above an attained fan value) rejected: leaf not proved: block 4 leaf 472 offset 47606 box [(0, 2), (1, 2), (0, 2), (4, 8), (3, 8), (0, 8), (1, 4), (2, 4), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 
+control: same leaf, target 835075 (must PASS, so 'rejected' here is bad) rejected: passed as expected
+delete root cell 5                                      rejected: root volumes do not add up to the domain
+shrink root 0 in coord 2                                rejected: root volumes do not add up to the domain
+merge split at byte 3 (cell deleted, sibling stretched) rejected: leaf not proved: block 4 leaf 1 offset 4 box [(0, 2), (0, 2), (0, 1), (0, 4), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)] (F
+delete leaf bytes at 34                                 rejected: leaf not proved: block 4 leaf 2 offset 37 box [(0, 2), (0, 2), (0, 1), (0, 4), (4, 8), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1), (0, 1)] (
+retarget one link                                       rejected: link box not inside destination region (block 3 -> 563)
+ALL FAULTS CAUGHT
