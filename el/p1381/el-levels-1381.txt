@@ -1,0 +1,23 @@
+depth 1 members 3 total 3 secs 0
+depth 2 members 6 total 9 secs 0
+depth 3 members 14 total 23 secs 1
+depth 4 members 4 total 27 secs 1
+depth 5 members 6 total 33 secs 1
+depth 6 members 10 total 43 secs 2
+depth 7 members 12 total 55 secs 3
+depth 8 members 20 total 75 secs 3
+depth 9 members 34 total 109 secs 4
+depth 10 members 38 total 147 secs 6
+depth 11 members 20 total 167 secs 7
+depth 12 members 24 total 191 secs 8
+depth 13 members 32 total 223 secs 9
+depth 14 members 34 total 257 secs 10
+depth 15 members 28 total 285 secs 11
+depth 16 members 24 total 309 secs 11
+depth 17 members 16 total 325 secs 12
+depth 18 members 26 total 351 secs 12
+depth 19 members 28 total 379 secs 13
+depth 20 members 26 total 405 secs 14
+depth 21 members 30 total 435 secs 15
+depth 22 members 50 total 485 secs 16
+STOPPED 1381 total 533 depth 22

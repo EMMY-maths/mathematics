@@ -1,0 +1,45 @@
+p=83 levels=338 total=43038 last level size=2
+model: variance 1.229, size-biased mean children 2.229
+
+== Check 1: which members carry the depth to the last level ==
+level, members, with descendants at the last level, unconditioned expectation Z*2/(sigma^2 (D-d)) (the tree is conditioned to reach D, so 1 is the floor)
+      1      1     1     0.00
+      2      2     1     0.01
+      3      4     1     0.02
+      6      6     1     0.03
+     11      6     1     0.03
+     29     26     1     0.14
+     57     79     1     0.46
+     85    108     1     0.69
+    113    171     1     1.24
+    141     93     1     0.77
+    169     94     1     0.91
+    197    143     1     1.65
+    225    152     1     2.19
+    253    234     1     4.48
+    281    165     1     4.71
+    309    140     1     7.86
+    319     46     1     3.94
+    334      6     1     2.44
+    337      2     1     2.00
+mean children: alive members 2.231 (n=308); all members 1.003
+mirror side of alive members: {'high': 176, 'low': 160, 'mid': 2}  all: {'low': 21266, 'high': 21266, 'mid': 505}
+r mod 2: alive [(0, 183), (1, 155)]  all [(0, 21866), (1, 21171)]
+r mod 3: alive [(0, 110), (1, 119), (2, 109)]  all [(0, 14638), (1, 14638), (2, 13761)]
+r mod 4: alive [(0, 95), (1, 84), (2, 88), (3, 71)]  all [(0, 10933), (1, 10815), (2, 10933), (3, 10356)]
+r mod 5: alive [(0, 84), (1, 75), (2, 61), (3, 60), (4, 58)]  all [(0, 8688), (1, 8923), (2, 8688), (3, 8369), (4, 8369)]
+twin pairs 21266: same h explained by the rule H2_r = 0 or parent digit (p-1)/2: 817 of 817; unexplained 0
+twin pairs 21266: same h 817 (chance 256.2); one twin alive 334, both alive 1
+
+== Check 2: the deepest line ==
+length 338; autocorrelation of r at lags 1..5: [0.025, -0.109, -0.068, -0.018, 0.036] (band +-0.109)
+autocorrelation of h at lags 1..5: [-0.011, -0.063, -0.001, 0.014, 0.023]
+repeated h values 298 (uniform-h chance 256.4, size-biased chance 299.0); repeated (h, h2, r) 1 (chance 0.0999)
+  repeated triple at line positions 272 and 291; next r: [48, 23, 32] vs [48, 59, 23]
+periods of r over the last half of the line: []
+children of line members: mean 2.228 (size-biased prediction 2.229); histogram [(2, 294), (3, 9), (4, 34)]
+first 30 r digits of the line: [82, 82, 56, 65, 1, 78, 5, 57, 64, 14, 30, 31, 72, 13, 43, 76, 18, 81, 61, 44, 8, 45, 23, 78, 70, 34, 5, 62, 20, 77]
+
+== Check 3: the end ==
+last three levels: sizes [4, 2, 2] ; h of last-level members in empty fibre: 2 of 2
+share of residues with no children: 0.530
