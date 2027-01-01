@@ -4,6 +4,6 @@
   "description": "An open notebook of attempts on open problems in mathematics, done with AI help and checked by computer where possible: the Eswarathasan-Levine conjecture, iterated harmonic numbers, and an independent check of a Lebesgue universal-cover certificate. Every result is labelled Proved (Lean), Proved (written, AI-checked), Computed, Heuristic, Known or May be new; see FINDINGS.md. Dead ends are kept.",
   "creators": [{"name": "EMMY-maths"}],
   "license": "MIT",
-  "keywords": ["harmonic numbers", "Eswarathasan-Levine conjecture", "iterated harmonic numbers", "Lean 4", "Lebesgue universal covering problem", "AI-assisted mathematics"],
+  "keywords": ["harmonic numbers", "Eswarathasan-Levine conjecture", "iterated harmonic numbers", "Lean 4", "Lebesgue universal covering problem", "mathematics with AI"],
   "notes": "Code under MIT (LICENSE); text under CC BY 4.0 (LICENSE-docs). Nothing here is peer reviewed."
 }
