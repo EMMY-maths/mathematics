@@ -10,8 +10,13 @@ conjecture: the density condition below is open.
 *Credit:* the statements were proposed by an AI model (OpenAI GPT-6.3 Astra, 30 Dec 2026), asked from public
 information only. A separate Claude agent then proved or checked each one ([PROOF.md](PROOF.md)), tested them
 exactly ([check.py](check.py), [check-result.txt](check-result.txt)), and had the write-up refereed by a second model
-(Claude Fable 5.2, [referee-report.txt](referee-report.txt)), whose fixes are included. No person has checked it, and
-nothing here is checked by Lean.
+(Claude Fable 5.2, [referee-report.txt](referee-report.txt)), whose fixes are included. No person has checked it. Claim 1 (the longer window) is also checked by Lean, kernel only:
+[../../lean/H2Window.lean](../../lean/H2Window.lean), result in [lean-result.txt](lean-result.txt). Claims 2 and 3 are not checked by Lean.
+
+*Novelty (searched 1 Jan 2027):* claim 1 is a short step from the classical Eswarathasan-Levine and Boyd lemma and the
+2p-1 window argument, and is probably not new in substance. Claim 2 is elementary. Claim 3 (a density of good primes
+suffices) was not found anywhere we could read. Not opened: the 2026 College Math. J. version of arXiv:2303.02832,
+Boyd 1994 and Eswarathasan-Levine 1991.
 
 ## Results
 

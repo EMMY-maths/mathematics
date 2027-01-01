@@ -7,7 +7,7 @@ Conjecture (Ash, Ash, Ash, Plaza, arXiv:2303.02832): S(n) is not an integer for 
 Known (public, with a Lean proof): if p is good, S(n) is not an integer for p-1 <= n <= 2p-1.
 
 Status words: **proved** (written proof below, every step checked by hand), **computed** (exact integer
-arithmetic in check.py), **gap** (a step not done). Nothing here is checked by Lean.
+arithmetic in check.py), **gap** (a step not done). Claim 1 is also checked by Lean (../../lean/H2Window.lean); the rest is not.
 
 ## Lemma 0 (block decomposition)
 

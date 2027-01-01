@@ -1,0 +1,13 @@
+== /w/H2Window.lean
+'H2Window.claim1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H2Window.claim1_not_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+'H2Window.two_le_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 0  time 37s
+== /w/H2WindowBad.lean
+/w/H2WindowBad.lean:801:45: error: omega could not prove the goal:
+'H2Window.claim1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'H2Window.claim1_not_int' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'H2Window.claim1' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'H2Window.claim1_not_int' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'H2Window.two_le_r' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit 1  time 11s
