@@ -15,8 +15,8 @@ exactly ([check.py](check.py), [check-result.txt](check-result.txt)), and had th
 
 *Novelty (searched 1 Jan 2027):* claim 1 is a short step from the classical Eswarathasan-Levine and Boyd lemma and the
 2p-1 window argument, and is probably not new in substance. Claim 2 is elementary. Claim 3 (a density of good primes
-suffices) was not found anywhere we could read. Not opened: the 2026 College Math. J. version of arXiv:2303.02832,
-Boyd 1994 and Eswarathasan-Levine 1991.
+suffices) was not found anywhere we could read. Read in full and not containing claims 1 or 3: the
+journal version of arXiv:2303.02832 (with N. McNew) and Boyd 1994. Not opened: Eswarathasan-Levine 1991.
 
 ## Results
 
