@@ -16,7 +16,9 @@ exactly ([check.py](check.py), [check-result.txt](check-result.txt)), and had th
 *Novelty (searched 1 Jan 2027):* claim 1 is a short step from the classical Eswarathasan-Levine and Boyd lemma and the
 2p-1 window argument, and is probably not new in substance. Claim 2 is elementary. Claim 3 (a density of good primes
 suffices) was not found anywhere we could read. Read in full and not containing claims 1 or 3: the
-journal version of arXiv:2303.02832 (with N. McNew) and Boyd 1994. Not opened: Eswarathasan-Levine 1991.
+journal version of arXiv:2303.02832 (with N. McNew) and Boyd 1994. Eswarathasan-Levine 1991 (read in full) does
+not contain them either; its identity (2.4), H(n) is p-integral exactly when floor(n/p) lies in J(p), is the fact the
+window rests on, since p r(p) is the first n >= p with H(n) p-integral.
 
 ## Results
 
