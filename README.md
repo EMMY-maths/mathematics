@@ -34,7 +34,7 @@ as the results: dead ends, refuted ideas and wrong proofs that a checker rejecte
 - [lebesgue/](lebesgue/): an independent verifier for a published computer certificate of the lower bound
   0.8385 in Lebesgue's universal covering problem, with planted-fault tests.
 - [cram/](cram/): misère Cram, a domino-placing game where the last player to move loses. Values not found in
-  the literature: 5x8 = 3 and 4x10 = 1 (two separately written solvers agree) and 4x11 = 1 (one solver).
+  the literature: 5x8 = 3, 6x7 = 0 and 4x10 = 1 (two separately written solvers agree) and 4x11 = 1 (one solver).
 
 Rough material is marked as such: NOTES.md files are working notes, and
 [el/out/explainer.html](el/out/explainer.html) is a plain-language snapshot from 27 Dec 2026 whose labels
