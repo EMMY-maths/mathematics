@@ -92,6 +92,7 @@ g- is Conway's misère Grundy value (0 = second player wins).
 |---|---|---|
 | Every published misère value up to 3x15, 4x9, 5x7 and 6x6 reproduced by solver A, and all but 3x13 to 3x15 by solver B | Known; Computed | [cram/README.md](cram/README.md) |
 | Misère 5x8 has g- = 3 (first player wins). Solver A, two runs with different settings, and solver B, a separately written program with no shared code, agree | May be new (no published value found; Siegel 2013 not read); Computed | [cram/](cram/), [cram/LITERATURE.md](cram/LITERATURE.md) |
+| Misère 6x7 has g- = 0 (second player wins). Solver A twice and solver B agree | May be new (no published value found; Siegel 2013 not read); Computed | [cram/](cram/) |
 | Misère 4x10 has g- = 1 (first player wins). Solver A twice and solver B agree | May be new; Computed | [cram/](cram/) |
 | Misère 4x11 has g- = 1 (first player wins). Solver A twice (move ordering on and off); one program only, not yet checked by solver B | May be new; Computed | [cram/](cram/) |
 

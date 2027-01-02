@@ -1,4 +1,4 @@
-# Misère Cram: new values for 5x8, 4x10 and 4x11
+# Misère Cram: new values for 5x8, 6x7, 4x10 and 4x11
 
 Cram: two players take turns placing a domino (covering two adjacent empty cells) on a rectangular board.
 In the misère version, the player who makes the last move LOSES.
@@ -12,6 +12,7 @@ first player wins.
 | Board | g- | First player | How sure |
 |---|---|---|---|
 | 5x8 | 3 | wins | Computed by two separately written programs (solver A twice, with different settings; solver B once) |
+| 6x7 | 0 | loses | Computed by two separately written programs (solver A twice, with different settings; solver B once) |
 | 4x10 | 1 | wins | Computed by two separately written programs (solver A twice; solver B once) |
 | 4x11 | 1 | wins | Computed by solver A twice (move ordering on and off); not yet checked by solver B |
 
@@ -43,8 +44,8 @@ Both were written by Claude (Anthropic). "Separately written" means no shared co
 
 ## Raw output
 
-[runs/](runs/): `r58a.out`, `r58b.out` (solver A, 5x8, two settings), `r410.out` (solver A, 4x10),
-`run-5x8.txt`, `run-4x10.txt` (solver B), `r411b.out` (solver A, 4x11, ordering off; the ordering-on run left only its checkpoint `ck411.txt`), and the checkpoint files `ck*.txt`
+[runs/](runs/): `r58a.out`, `r58b.out` (solver A, 5x8, two settings), `r67a.out`, `r67b.out` (solver A, 6x7, two settings), `r410.out` (solver A, 4x10),
+`run-5x8.txt`, `run-6x7.txt`, `run-4x10.txt` (solver B), `r411b.out` (solver A, 4x11, ordering off; the ordering-on run left only its checkpoint `ck411.txt`), and the checkpoint files `ck*.txt`
 (one line per solved position near the root: board key in hex, heap field, 1 if the player to move wins). Times are on one CPU thread of a laptop.
 
 | Run | Nodes | Time |
@@ -52,6 +53,8 @@ Both were written by Claude (Anthropic). "Separately written" means no shared co
 | 5x8, solver A, move ordering on | 338 M | 2,601 s |
 | 5x8, solver A, ordering off | 794 M | 2,953 s |
 | 5x8, solver B | 44.8 G | 11,039 s |
+| 6x7, solver A, ordering on / off | 29.3 M / 35.9 M | 91 s / 109 s |
+| 6x7, solver B | 14.7 G | 2,742 s |
 | 4x10, solver A, ordering on / off | 12.0 M / 28.4 M | 46 s / 95 s |
 | 4x10, solver B | | 1,506 s |
 | 4x11, solver A, ordering on | 185.8 M | 553 s |

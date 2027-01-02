@@ -1,0 +1,3 @@
+6x7 + *0 : P (second player wins)  (nodes 14739383911, 2741.9s)
+RESULT 6x7 misere value 0
+exit=0
