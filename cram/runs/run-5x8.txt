@@ -1,0 +1,6 @@
+5x8 + *0 : N (first player wins)  (nodes 584431488, 104.0s)
+5x8 + *1 : N (first player wins)  (nodes 4112393050, 985.3s)
+5x8 + *2 : N (first player wins)  (nodes 9112903985, 2323.0s)
+5x8 + *3 : P (second player wins)  (nodes 44832052161, 11039.1s)
+RESULT 5x8 misere value 3
+exit=0

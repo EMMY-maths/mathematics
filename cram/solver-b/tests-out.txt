@@ -1,0 +1,30 @@
+3x1 expect 0 got 0 ok
+3x2 expect 0 got 0 ok
+3x3 expect 1 got 1 ok
+3x4 expect 0 got 0 ok
+3x5 expect 0 got 0 ok
+3x6 expect 1 got 1 ok
+3x7 expect 0 got 0 ok
+3x8 expect 0 got 0 ok
+3x9 expect 1 got 1 ok
+3x10 expect 0 got 0 ok
+3x11 expect 0 got 0 ok
+3x12 expect 1 got 1 ok
+3x13 expect 0 got TIMEOUT FAIL
+3x14 expect 0 got TIMEOUT FAIL
+3x15 expect 1 got TIMEOUT FAIL
+4x4 expect 0 got 0 ok
+4x5 expect 0 got 0 ok
+4x6 expect 0 got 0 ok
+4x7 expect 1 got 1 ok
+4x8 expect 1 got 1 ok
+4x9 expect 1 got 1 ok
+5x5 expect 2 got 2 ok
+5x6 expect 1 got 1 ok
+5x7 expect 1 got 1 ok
+6x6 expect 1 got 1 ok
+PASS 22 FAIL 3
+
+real	10m13.782s
+user	10m12.027s
+sys	0m1.433s

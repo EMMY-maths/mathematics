@@ -1,0 +1,4 @@
+4x10 + *0 : N (first player wins)  (nodes 337547883, 99.8s)
+4x10 + *1 : P (second player wins)  (nodes 6266386046, 1505.7s)
+RESULT 4x10 misere value 1
+exit=0

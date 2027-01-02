@@ -83,6 +83,18 @@ These two repositories are not refereed, and we have not checked their Lean code
 |---|---|---|
 | The upper bounds in DeepMind formal-conjectures (side 3.877084 for 11 squares, 4.6756 for 17) have kernel-only Lean proofs in [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents); both cases were reported solved in 2026 with the old records (Trump 1979, Bidwell 1998) as the answer. We rebuilt their files (they check) and wrote our own proofs, which also check; ours add nothing new, so they are not published | Known | none |
 
+## Misère Cram ([cram/](cram/))
+
+Cram: players take turns placing a domino on an empty board; in misère play the last player to move loses.
+g- is Conway's misère Grundy value (0 = second player wins).
+
+| Result | Label | Where |
+|---|---|---|
+| Every published misère value up to 3x15, 4x9, 5x7 and 6x6 reproduced by solver A, and all but 3x13 to 3x15 by solver B | Known; Computed | [cram/README.md](cram/README.md) |
+| Misère 5x8 has g- = 3 (first player wins). Solver A, two runs with different settings, and solver B, a separately written program with no shared code, agree | May be new (no published value found; Siegel 2013 not read); Computed | [cram/](cram/), [cram/LITERATURE.md](cram/LITERATURE.md) |
+| Misère 4x10 has g- = 1 (first player wins). Solver A twice and solver B agree | May be new; Computed | [cram/](cram/) |
+| Misère 4x11 has g- = 1 (first player wins). Solver A twice (move ordering on and off); one program only, not yet checked by solver B | May be new; Computed | [cram/](cram/) |
+
 ## What failed
 
 Wrong turns are kept on purpose: [el/DEAD-ENDS.md](el/DEAD-ENDS.md) and the "Dead ends" section of
