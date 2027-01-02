@@ -24,6 +24,15 @@ header (body table, target). Both files come from MIT-licensed material, copyrig
 Computed, not a formal proof. The full run accepts the certificate at target 838500/10^6:
 all 564 blocks, all 59,356,789 polygon leaves (7,836,849 + 51,519,940), 516,928 links.
 Outputs: [runs/full-part1.out](runs/full-part1.out) and [runs/full.out](runs/full.out) (about 2.7 hours in total).
+Every finished block is listed in [runs/full.log](runs/full.log).
+
+**How the run was split, and a later edit.** The run was stopped once and resumed. The first part was stopped during
+its last block (104), when 7,796,628 of its 7,836,849 leaves had been reported as checked. Two minutes after the whole
+run ended we edited verify.py: the earlier version could list a block as finished in the log even if one of its leaves
+had failed. The same edit added a switch that plants a fault; the mathematics did not change. Failures were always
+printed, and none was printed, so only the unreported end of block 104 was in doubt. We checked all of block 104 again
+with the published file: accepted, 1,506,221 leaves ([runs/block104-recheck.out](runs/block104-recheck.out)). The other
+563 blocks were checked with the earlier version.
 
 ## Can the check fail?
 
@@ -32,6 +41,9 @@ Outputs: [runs/full-part1.out](runs/full-part1.out) and [runs/full.out](runs/ful
   the control passes: [runs/faults.out](runs/faults.out).
 - The parallel path with a raised target on block 4 rejects 252 of 600 leaves and names each:
   [runs/fault-pool.out](runs/fault-pool.out).
+- [newfaults.py](newfaults.py) plants kinds of fault that faults.py does not cover: test bodies enlarged, turned or
+  reordered, wrong cut-offs, bad links, stray bytes. All are rejected and the controls pass:
+  [runs/newfaults.out](runs/newfaults.out). It does not need the certificate.
 - [test_soundness.py](test_soundness.py) compares the certified leaf bound with direct floating-point fan areas at
   9,345 random poses, and re-checks the R3 cut-off by an independent hull: [runs/test_soundness.out](runs/test_soundness.out).
 
@@ -49,6 +61,7 @@ SHA256SUMS. Then
 
     python verify.py dominio_838500.h8c --points points.json --mode full --procs 4
     python faults.py dominio_838500.h8c points.json
+    python newfaults.py
     python test_soundness.py dominio_838500.h8c points.json
 
 Python 3.12 with mpmath.

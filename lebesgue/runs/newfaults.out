@@ -1,0 +1,30 @@
+OK  control: true bodies | accepted
+OK  D grown by 1e-12 | rejected: disc point outside D
+OK  R3 grown by 1e-12 | rejected: sample point of R3 not within EPS of the true body
+OK  R3 rotated by 1e-9 | rejected: sample point of R3 not within EPS of the true body
+OK  R5 grown by 1e-12 | rejected: sample point of R5 not within EPS of the true body
+OK  R5 rotated by 1e-9 | rejected: sample point of R5 not within EPS of the true body
+OK  R7 grown by 1e-12 | rejected: sample point of R7 not within EPS of the true body
+OK  R7 rotated by 1e-9 | rejected: sample point of R7 not within EPS of the true body
+OK  table R body grown | rejected: sample point of R9 not within EPS of the true body
+OK  table P body grown | rejected: diameter > 1
+OK  table P body rotated | rejected: not mirror symmetric
+OK  table P body, one point moved one unit | rejected: not mirror symmetric
+OK  table P body, order reversed | rejected: not strictly convex
+OK  table P body, translation range too small | rejected: stadium cut-off P[c=770/1000]
+OK  table R body, rotation period halved | rejected: R body
+OK  control: R3 cut-off at the true radius | accepted
+OK  R3 cut-off, radius 5% smaller | rejected: R3 cut-off fails in direction 0
+OK  cut-off leaf on the whole square, slot 1 | rejected: cut-off leaf fails
+OK  cut-off leaf on the whole square, slot 2 | rejected: cut-off leaf fails
+OK  cut-off leaf on the whole square, slot 3 | rejected: cut-off leaf fails
+OK  cut-off leaf on the whole square, slot 4 | rejected: cut-off leaf fails
+OK  cut-off leaf on the whole square, slot 5 | rejected: cut-off leaf fails
+OK  control: link to an equal region | accepted
+OK  link to itself | rejected: link index
+OK  link backwards | rejected: link index
+OK  link past the end | rejected: link index
+OK  extra byte after the tree | rejected: tree not consumed exactly
+OK  unknown token | rejected: bad token 16
+cut_ok against a separate formula: 200000 boxes, 14840 cut, 0 disagree
+ALL NEW FAULTS CAUGHT

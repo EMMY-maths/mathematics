@@ -1,0 +1,7 @@
+target 838500 blocks 564 roots 12
+roots tile the base domain
+bodies, stadium cut-offs and clearances ok (1s)
+R3 cut-off at rho1 ok, min excess 5.603e-04 (25s)
+block 104 traversed: {"leaves": 1506221}; leaves checked so far 1500000; 485s
+totals {"struct_leaves": 1506221} time 512s
+ACCEPTED (full mode) target 838500/10^6: all blocks, all polygon leaves
